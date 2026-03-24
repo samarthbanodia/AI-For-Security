@@ -1,0 +1,861 @@
+{
+  "doc_id": "54c92b6afe4a8763",
+  "doc_title": "54C92B6Afe4A8763",
+  "source_file": "data/reports/pahalgam_report.txt",
+  "threat_actors": [
+    {
+      "name": "Pakistan Cyber Force",
+      "aliases": [
+        "PCF",
+        "PakCyberForce"
+      ],
+      "nation_state": "Pakistan",
+      "motivation": "hacktivism",
+      "sophistication": "unknown",
+      "confidence": 0.9,
+      "evidence": "The primary threat actors identified include Pakistan Cyber Force (PCF)...",
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0000",
+        "54c92b6afe4a8763_chunk_0001",
+        "54c92b6afe4a8763_chunk_0002"
+      ]
+    },
+    {
+      "name": "Team Insane PK",
+      "aliases": [],
+      "nation_state": "unknown",
+      "motivation": "hacktivism",
+      "sophistication": "unknown",
+      "confidence": 0.9,
+      "evidence": "The primary threat actors identified include... Team Insane PK...",
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0000",
+        "54c92b6afe4a8763_chunk_0001",
+        "54c92b6afe4a8763_chunk_0002"
+      ]
+    },
+    {
+      "name": "Silent Cyber Force",
+      "aliases": [],
+      "nation_state": "unknown",
+      "motivation": "hacktivism",
+      "sophistication": "unknown",
+      "confidence": 0.9,
+      "evidence": "The primary threat actors identified include... Silent Cyber Force...",
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0000",
+        "54c92b6afe4a8763_chunk_0001",
+        "54c92b6afe4a8763_chunk_0002"
+      ]
+    },
+    {
+      "name": "APT36",
+      "aliases": [
+        "Transparent Tribe",
+        "Mythic Kitten"
+      ],
+      "nation_state": "Pakistan",
+      "motivation": "espionage",
+      "sophistication": "advanced",
+      "confidence": 0.9,
+      "evidence": "suspected coordination from state-affiliated groups including APT36 (also known as Transparent Tribe or Mythic Kitten)...",
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0000",
+        "54c92b6afe4a8763_chunk_0001",
+        "54c92b6afe4a8763_chunk_0002",
+        "54c92b6afe4a8763_chunk_0004",
+        "54c92b6afe4a8763_chunk_0008"
+      ]
+    }
+  ],
+  "intrusion_sets": [],
+  "attack_campaigns": [
+    {
+      "name": "Operation Sindoor Cyber War",
+      "aliases": [],
+      "description": "A coordinated wave of cyber operations targeting Indian government websites, including DDoS attacks and website defacements.",
+      "start_date": "2025-04-23",
+      "end_date": "2025-05-05",
+      "objective": "Disruption of Indian government and financial infrastructure in response to the Pahalgam attack.",
+      "confidence": 0.9,
+      "evidence": "Pakistan Cyber Force (PCF) announced 'Operation Sindoor Cyber War' targeting Indian government websites.",
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0000"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "name": "CrimsonRAT",
+      "aliases": [],
+      "description": "A remote access trojan associated with APT36, used in spear-phishing campaigns.",
+      "tool_type": "rat",
+      "mitre_software_id": "S-XXXX",
+      "confidence": 0.72,
+      "evidence": "Deploy EDR solutions capable of detecting CrimsonRAT and similar RAT families on government endpoints.",
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0000",
+        "54c92b6afe4a8763_chunk_0003",
+        "54c92b6afe4a8763_chunk_0004",
+        "54c92b6afe4a8763_chunk_0006"
+      ]
+    }
+  ],
+  "malware": [
+    {
+      "name": "CrimsonRAT",
+      "aliases": [],
+      "description": "Malware used for espionage, associated with APT36.",
+      "malware_type": "rat",
+      "platforms": [],
+      "mitre_software_id": "S-XXXX",
+      "confidence": 0.9,
+      "evidence": "Emails spoofing legitimate gov.in addresses delivered malicious attachments with suspected CrimsonRAT payloads (associated with APT36).",
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0001",
+        "54c92b6afe4a8763_chunk_0002",
+        "54c92b6afe4a8763_chunk_0005",
+        "54c92b6afe4a8763_chunk_0007",
+        "54c92b6afe4a8763_chunk_0008"
+      ]
+    }
+  ],
+  "vulnerabilities": [],
+  "threat_objects": [
+    {
+      "name": "National Informatics Centre",
+      "object_type": "infrastructure",
+      "sector": "government",
+      "country": "India",
+      "domain": "nic.in",
+      "ip": null,
+      "criticality": "high",
+      "confidence": 0.9,
+      "evidence": "Sustained volumetric DDoS attacks (UDP flood, SYN flood) targeting: - National Informatics Centre (NIC) infrastructure...",
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0000",
+        "54c92b6afe4a8763_chunk_0001"
+      ]
+    },
+    {
+      "name": "Indian Railways booking portal",
+      "object_type": "infrastructure",
+      "sector": "other",
+      "country": "India",
+      "domain": "irctc.co.in",
+      "ip": null,
+      "criticality": "high",
+      "confidence": 0.9,
+      "evidence": "Sustained volumetric DDoS attacks (UDP flood, SYN flood) targeting: - Indian Railways booking portal (irctc.co.in)...",
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0000"
+      ]
+    },
+    {
+      "name": "State Bank of India",
+      "object_type": "organization",
+      "sector": "financial",
+      "country": "India",
+      "domain": "sbi.co.in",
+      "ip": null,
+      "criticality": "high",
+      "confidence": 0.9,
+      "evidence": "Sustained volumetric DDoS attacks (UDP flood, SYN flood) targeting: - State Bank of India (sbi.co.in)...",
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0000",
+        "54c92b6afe4a8763_chunk_0001"
+      ]
+    },
+    {
+      "name": "Indian Army",
+      "object_type": "organization",
+      "sector": "military",
+      "country": "India",
+      "domain": "army.mil.in",
+      "ip": null,
+      "criticality": "critical",
+      "confidence": 0.9,
+      "evidence": "Silent Cyber Force claimed to have exfiltrated Indian Army personnel data.",
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0000",
+        "54c92b6afe4a8763_chunk_0001"
+      ]
+    },
+    {
+      "name": "Indian Railways",
+      "object_type": "organization",
+      "sector": "transportation",
+      "country": "India",
+      "domain": "irctc.co.in",
+      "ip": null,
+      "criticality": "high",
+      "confidence": 0.9,
+      "evidence": "Impact: Ticketing portal outages lasting 2-4 hours on April 26-27",
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0001"
+      ]
+    },
+    {
+      "name": "Ministry of External Affairs",
+      "object_type": "organization",
+      "sector": "government",
+      "country": "India",
+      "domain": "mea.gov.in",
+      "ip": null,
+      "criticality": "high",
+      "confidence": 0.9,
+      "evidence": "Impact: Targeted in spear-phishing campaigns; no confirmed compromise",
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0001",
+        "54c92b6afe4a8763_chunk_0002"
+      ]
+    },
+    {
+      "name": "gov.in/mil.in infrastructure",
+      "object_type": "infrastructure",
+      "sector": "government",
+      "country": "India",
+      "domain": "gov.in/mil.in",
+      "ip": null,
+      "criticality": "critical",
+      "confidence": 0.72,
+      "evidence": "Deploy upstream DDoS mitigation (Cloudflare, Akamai Prolexic) for all critical gov.in/mil.in infrastructure.",
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0003"
+      ]
+    },
+    {
+      "name": "government domains",
+      "object_type": "organization",
+      "sector": "government",
+      "country": "unknown",
+      "domain": "unknown",
+      "ip": "unknown",
+      "criticality": "high",
+      "confidence": 0.72,
+      "evidence": "Implement DMARC/DKIM/SPF enforcement across all government domains.",
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0004"
+      ]
+    },
+    {
+      "name": "government endpoints",
+      "object_type": "system",
+      "sector": "government",
+      "country": "unknown",
+      "domain": "unknown",
+      "ip": "unknown",
+      "criticality": "high",
+      "confidence": 0.72,
+      "evidence": "Deploy EDR solutions capable of detecting CrimsonRAT and similar RAT families on government endpoints.",
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0004",
+        "54c92b6afe4a8763_chunk_0005",
+        "54c92b6afe4a8763_chunk_0006"
+      ]
+    }
+  ],
+  "indicators": [
+    {
+      "type": "ip",
+      "value": "103.146.254.12",
+      "context": "DDoS Infrastructure",
+      "associated_malware": [],
+      "associated_technique": "T1498",
+      "confidence": 0.9,
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0001"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "45.130.228.87",
+      "context": "DDoS Infrastructure",
+      "associated_malware": [],
+      "associated_technique": "T1498",
+      "confidence": 0.9,
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0001"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "194.165.16.53",
+      "context": "DDoS Infrastructure",
+      "associated_malware": [],
+      "associated_technique": "T1498",
+      "confidence": 0.9,
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0001"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "update-service[.]pk",
+      "context": "Botnet C2 domain",
+      "associated_malware": [],
+      "associated_technique": "T1498",
+      "confidence": 0.9,
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0001"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "185.220.101.47",
+      "context": "Defacement Infrastructure",
+      "associated_malware": [],
+      "associated_technique": "T1491.002",
+      "confidence": 0.9,
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0001"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "a3f1d2e4b6c8a9f0123456789abcdef0123456789abcdef0123456789abcdef01",
+      "context": "Malware Indicators (CrimsonRAT)",
+      "associated_malware": [
+        "CrimsonRAT"
+      ],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0001"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "cloud-update[.]info",
+      "context": "Malware Indicators (CrimsonRAT)",
+      "associated_malware": [
+        "CrimsonRAT"
+      ],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0001"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "gov-india-portal[.]com",
+      "context": "Phishing Infrastructure",
+      "associated_malware": [],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0001"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "mail-nic-india[.]net",
+      "context": "Phishing Infrastructure",
+      "associated_malware": [],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0001"
+      ]
+    },
+    {
+      "type": "email",
+      "value": "security-alert@gov-india-portal[.]com",
+      "context": "Phishing Infrastructure",
+      "associated_malware": [],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "54c92b6afe4a8763_chunk_0001"
+      ]
+    }
+  ],
+  "attack_steps": [
+    {
+      "sequence": 1,
+      "technique_id": "T1498",
+      "technique_name": "Network Denial of Service",
+      "tactic": "Impact",
+      "tool_or_malware": null,
+      "target": "Indian government websites",
+      "description": "Initial DDoS attacks launched against gov.in domains.",
+      "confidence": 0.9
+    },
+    {
+      "sequence": 2,
+      "technique_id": "T1491.002",
+      "technique_name": "Defacement",
+      "tactic": "Impact",
+      "tool_or_malware": null,
+      "target": "Indian government websites",
+      "description": "Team Insane PK defaced over 70 Indian government websites including army.mil.in and several state government portals.",
+      "confidence": 0.9
+    },
+    {
+      "sequence": 3,
+      "technique_id": "T1041",
+      "technique_name": "Exfiltration Over C2 Channel",
+      "tactic": "Exfiltration",
+      "tool_or_malware": null,
+      "target": "Indian Army personnel data",
+      "description": "Silent Cyber Force claimed to have exfiltrated Indian Army personnel data.",
+      "confidence": 0.9
+    },
+    {
+      "sequence": 3,
+      "technique_id": "T1190",
+      "technique_name": "Exploit Public-Facing Application",
+      "tactic": "Initial Access",
+      "tool_or_malware": null,
+      "target": "state government portals",
+      "description": "SQL injection vulnerabilities exploited.",
+      "confidence": 0.9
+    },
+    {
+      "sequence": 4,
+      "technique_id": "T1566.001",
+      "technique_name": "Spear Phishing Attachment",
+      "tactic": "Initial Access",
+      "tool_or_malware": "CrimsonRAT",
+      "target": "Indian defense ministry officials",
+      "description": "Targeted spear-phishing campaigns observed against Indian defense ministry officials.",
+      "confidence": 0.9
+    },
+    {
+      "sequence": 5,
+      "technique_id": "T1041",
+      "technique_name": "Exfiltration Over C2 Channel",
+      "tactic": "Exfiltration",
+      "tool_or_malware": "CrimsonRAT",
+      "target": null,
+      "description": "Claimed data exfiltration of 5,000 records. CrimsonRAT configured for C2 exfiltration.",
+      "confidence": 0.5
+    },
+    {
+      "sequence": 6,
+      "technique_id": "T1003",
+      "technique_name": "OS Credential Dumping",
+      "tactic": "Credential Access",
+      "tool_or_malware": "CrimsonRAT",
+      "target": null,
+      "description": "Post-exploitation credential harvesting techniques associated with CrimsonRAT.",
+      "confidence": 0.9
+    },
+    {
+      "sequence": 7,
+      "technique_id": "T1110",
+      "technique_name": "Brute Force",
+      "tactic": "Credential Access",
+      "tool_or_malware": null,
+      "target": "Indian government login portals",
+      "description": "Automated credential stuffing observed in logs.",
+      "confidence": 0.9
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2025-04-22",
+      "event": "Pahalgam terrorist attack — 26 civilians killed by Pakistan-linked militants.",
+      "confidence": 0.9
+    },
+    {
+      "date": "2025-04-23",
+      "event": "Pakistan Cyber Force (PCF) announced 'Operation Sindoor Cyber War' targeting Indian government websites.",
+      "confidence": 0.9
+    },
+    {
+      "date": "2025-04-25",
+      "event": "Team Insane PK defaced over 70 Indian government websites including army.mil.in and several state government portals.",
+      "confidence": 0.9
+    },
+    {
+      "date": "2025-04-26",
+      "event": "Sustained volumetric DDoS attacks targeting NIC infrastructure, Indian Railways booking portal, and State Bank of India.",
+      "confidence": 0.9
+    },
+    {
+      "date": "2025-04-26",
+      "event": "Ticketing portal outages lasting 2-4 hours on April 26-27 for Indian Railways.",
+      "confidence": 0.9
+    },
+    {
+      "date": "2025-04-27",
+      "event": "Ticketing portal outages lasting 2-4 hours on April 26-27 for Indian Railways.",
+      "confidence": 0.9
+    },
+    {
+      "date": "2025-04-29",
+      "event": "Silent Cyber Force claimed to have exfiltrated Indian Army personnel data.",
+      "confidence": 0.9
+    },
+    {
+      "date": "2025-05-01",
+      "event": "Targeted spear-phishing campaigns observed against Indian defense ministry officials.",
+      "confidence": 0.9
+    }
+  ],
+  "impact": [],
+  "relationships": [
+    {
+      "source_type": "TA",
+      "source_name": "Pakistan Cyber Force",
+      "relationship": "CONDUCTED",
+      "target_type": "AC",
+      "target_name": "Operation Sindoor Cyber War",
+      "confidence": 0.9,
+      "evidence_text": "Pakistan Cyber Force (PCF) announced 'Operation Sindoor Cyber War' targeting Indian government websites.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "Team Insane PK",
+      "relationship": "CONDUCTED",
+      "target_type": "AC",
+      "target_name": "Operation Sindoor Cyber War",
+      "confidence": 0.9,
+      "evidence_text": "Team Insane PK defaced over 70 Indian government websites including army.mil.in and several state government portals.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "Silent Cyber Force",
+      "relationship": "CONDUCTED",
+      "target_type": "AC",
+      "target_name": "Operation Sindoor Cyber War",
+      "confidence": 0.9,
+      "evidence_text": "Silent Cyber Force claimed to have exfiltrated Indian Army personnel data.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "APT36",
+      "relationship": "ATTRIBUTED_TO",
+      "target_type": "IS",
+      "target_name": "APT36",
+      "confidence": 0.9,
+      "evidence_text": "Suspected coordination from state-affiliated groups including APT36 (also known as Transparent Tribe or Mythic Kitten).",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "APT36",
+      "relationship": "DEPLOYED",
+      "target_type": "TO",
+      "target_name": "CrimsonRAT",
+      "confidence": 0.9,
+      "evidence_text": "Emails spoofing legitimate gov.in addresses delivered malicious attachments with suspected CrimsonRAT payloads (associated with APT36).",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "AC",
+      "source_name": "Operation Sindoor Cyber War",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "National Informatics Centre",
+      "confidence": 0.9,
+      "evidence_text": "Sustained volumetric DDoS attacks (UDP flood, SYN flood) targeting: - National Informatics Centre (NIC) infrastructure.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "AC",
+      "source_name": "Operation Sindoor Cyber War",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "Indian Railways booking portal",
+      "confidence": 0.9,
+      "evidence_text": "Sustained volumetric DDoS attacks (UDP flood, SYN flood) targeting: - Indian Railways booking portal (irctc.co.in).",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "AC",
+      "source_name": "Operation Sindoor Cyber War",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "State Bank of India",
+      "confidence": 0.9,
+      "evidence_text": "Sustained volumetric DDoS attacks (UDP flood, SYN flood) targeting: - State Bank of India (sbi.co.in).",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "Silent Cyber Force",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "Indian Army",
+      "confidence": 0.9,
+      "evidence_text": "Silent Cyber Force claimed to have exfiltrated Indian Army personnel data.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "APT36",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "Indian defense ministry officials",
+      "confidence": 0.9,
+      "evidence_text": "Targeted spear-phishing campaigns observed against Indian defense ministry officials.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "MW",
+      "source_name": "CrimsonRAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "Ministry of External Affairs",
+      "confidence": 0.9,
+      "evidence_text": "Impact: Targeted in spear-phishing campaigns; no confirmed compromise.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "Pakistan Cyber Force",
+      "relationship": "USES",
+      "target_type": "TO",
+      "target_name": "DDoS Infrastructure",
+      "confidence": 0.9,
+      "evidence_text": "Volumetric DDoS attacks against NIC, IRCTC, SBI using UDP/SYN flood techniques.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "Team Insane PK",
+      "relationship": "USES",
+      "target_type": "TO",
+      "target_name": "Defacement Infrastructure",
+      "confidence": 0.9,
+      "evidence_text": "70+ Indian government websites defaced with nationalist messages.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "Team Insane PK",
+      "relationship": "USES",
+      "target_type": "TO",
+      "target_name": "SQL Injection",
+      "confidence": 0.9,
+      "evidence_text": "SQL injection vulnerabilities exploited on several state government portals.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "APT36",
+      "relationship": "ATTRIBUTED_TO",
+      "target_type": "IS",
+      "target_name": "ISI",
+      "confidence": 0.9,
+      "evidence_text": "Nation-state: Pakistan (ISI-linked).",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "Pakistan Cyber Force",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "National Informatics Centre",
+      "confidence": 0.9,
+      "evidence_text": "Impact: Intermittent service disruption to hosted government portals.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "Pakistan Cyber Force",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "Indian Railways",
+      "confidence": 0.9,
+      "evidence_text": "Impact: Ticketing portal outages lasting 2-4 hours on April 26-27.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "Pakistan Cyber Force",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "State Bank of India",
+      "confidence": 0.9,
+      "evidence_text": "Impact: Brief online banking disruption; no confirmed data breach.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "Team Insane PK",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "Indian Army",
+      "confidence": 0.9,
+      "evidence_text": "Impact: Public-facing website defaced (restored within 3 hours).",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "Pakistan Cyber Force",
+      "relationship": "USES",
+      "target_type": "TO",
+      "target_name": "T1498 - Network Denial of Service",
+      "confidence": 0.9,
+      "evidence_text": "Used by: Pakistan Cyber Force, Team Insane PK. Evidence: Volumetric DDoS attacks against NIC, IRCTC, SBI using UDP/SYN flood techniques.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "Team Insane PK",
+      "relationship": "USES",
+      "target_type": "TO",
+      "target_name": "T1498 - Network Denial of Service",
+      "confidence": 0.9,
+      "evidence_text": "Used by: Pakistan Cyber Force, Team Insane PK. Evidence: Volumetric DDoS attacks against NIC, IRCTC, SBI using UDP/SYN flood techniques.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "Team Insane PK",
+      "relationship": "USES",
+      "target_type": "TO",
+      "target_name": "T1491.002 - Website Defacement: External",
+      "confidence": 0.9,
+      "evidence_text": "Used by: Team Insane PK, Pakistan Cyber Force. Evidence: 70+ Indian government websites defaced with nationalist messages.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "Pakistan Cyber Force",
+      "relationship": "USES",
+      "target_type": "TO",
+      "target_name": "T1491.002 - Website Defacement: External",
+      "confidence": 0.9,
+      "evidence_text": "Used by: Team Insane PK, Pakistan Cyber Force. Evidence: 70+ Indian government websites defaced with nationalist messages.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "Team Insane PK",
+      "relationship": "USES",
+      "target_type": "TO",
+      "target_name": "T1190 - Exploit Public-Facing Application",
+      "confidence": 0.9,
+      "evidence_text": "Used by: Team Insane PK. Evidence: SQL injection vulnerabilities exploited on several state government portals.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "APT36",
+      "relationship": "USES",
+      "target_type": "TO",
+      "target_name": "T1566.001 - Phishing: Spear Phishing Attachment",
+      "confidence": 0.9,
+      "evidence_text": "Used by: APT36 / Transparent Tribe. Evidence: Malicious email attachments sent to Indian defense ministry officials. Emails spoofed legitimate gov.in addresses.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "APT36",
+      "relationship": "USES",
+      "target_type": "TO",
+      "target_name": "T1041 - Exfiltration Over C2 Channel",
+      "confidence": 0.5,
+      "evidence_text": "Used by: Silent Cyber Force, APT36. Evidence: Claimed data exfiltration of 5,000 records. CrimsonRAT configured for C2 exfiltration.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "APT36",
+      "relationship": "USES",
+      "target_type": "TO",
+      "target_name": "T1003 - OS Credential Dumping",
+      "confidence": 0.9,
+      "evidence_text": "Used by: APT36 / Transparent Tribe. Evidence: Post-exploitation credential harvesting techniques associated with CrimsonRAT.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "Silent Cyber Force",
+      "relationship": "USES",
+      "target_type": "TO",
+      "target_name": "T1041 - Exfiltration Over C2 Channel",
+      "confidence": 0.5,
+      "evidence_text": "Used by: Silent Cyber Force, APT36. Evidence: Claimed data exfiltration of 5,000 records. CrimsonRAT configured for C2 exfiltration.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "Silent Cyber Force",
+      "relationship": "USES",
+      "target_type": "TO",
+      "target_name": "T1110 - Brute Force",
+      "confidence": 0.9,
+      "evidence_text": "Used by: Silent Cyber Force. Evidence: Automated credential stuffing against Indian government login portals observed in logs.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "MW",
+      "source_name": "CrimsonRAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "Indian defense ministry officials",
+      "confidence": 0.9,
+      "evidence_text": "Malicious email attachments sent to Indian defense ministry officials. Emails spoofed legitimate gov.in addresses.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "MW",
+      "source_name": "CrimsonRAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "Indian government login portals",
+      "confidence": 0.9,
+      "evidence_text": "Post-exploitation credential harvesting techniques associated with CrimsonRAT.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "APT36",
+      "relationship": "ATTRIBUTED_TO",
+      "target_type": "IS",
+      "target_name": "Transparent Tribe",
+      "confidence": 0.7,
+      "evidence_text": "MEDIUM CONFIDENCE: APT36/Transparent Tribe involvement in post-attack spear-phishing campaigns. CrimsonRAT samples share infrastructure with previously attributed APT36 operations.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TO",
+      "source_name": "CrimsonRAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "gov.in/mil.in infrastructure",
+      "confidence": 0.72,
+      "evidence_text": "Deploy EDR solutions capable of detecting CrimsonRAT and similar RAT families on government endpoints.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TO",
+      "source_name": "CrimsonRAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "government endpoints",
+      "confidence": 0.72,
+      "evidence_text": "Deploy EDR solutions capable of detecting CrimsonRAT and similar RAT families on government endpoints.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "MW",
+      "source_name": "CrimsonRAT",
+      "relationship": "ATTRIBUTED_TO",
+      "target_type": "TA",
+      "target_name": "APT36",
+      "confidence": 0.72,
+      "evidence_text": "Deploy IPS signatures for known APT36/CrimsonRAT C2 communication patterns.",
+      "source_doc": "54c92b6afe4a8763"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "APT36",
+      "relationship": "USES",
+      "target_type": "MW",
+      "target_name": "CrimsonRAT",
+      "confidence": 0.72,
+      "evidence_text": "Deploy IPS signatures for known APT36/CrimsonRAT C2 communication patterns.",
+      "source_doc": "54c92b6afe4a8763"
+    }
+  ]
+}

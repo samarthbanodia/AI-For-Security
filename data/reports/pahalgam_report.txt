@@ -1,0 +1,230 @@
+TITLE: Advisory: Pahalgam Attack themed decoys used by APT36 to target the Indian Government
+SOURCE: Seqrite Labs APT Team
+DATE: April 2025
+
+=== OVERVIEW ===
+
+Seqrite Labs APT team has discovered "Pahalgam Terror Attack" themed documents being used by the
+Pakistan-linked APT group Transparent Tribe (APT36) to target Indian Government and Defense personnel.
+The campaign involves both credential phishing and deployment of malicious payloads, with fake domains
+impersonating Jammu & Kashmir Police and Indian Air Force (IAF) created shortly after the April 22, 2025
+attack. This advisory alerts about the phishing PDF and domains used to uncover similar activity along
+with macro-laced document used to deploy the group's well-known Crimson RAT.
+
+=== ANALYSIS ===
+
+The PDF in question was created on April 24, 2025, with the author listed as "Kalu Badshah". The names
+of this phishing document are related to the response measures by the Indian Government regarding the attack.
+
+OBSERVED PHISHING DOCUMENT NAMES:
+- Action Points & Response by Govt Regarding Pahalgam Terror Attack.pdf
+- Report Update Regarding Pahalgam Terror Attack.pdf
+- Report & Update Regarding Pahalgam Terror Attack.pdf
+- J&K Police Letter Dated 17 April 2025.pdf
+- ROD on Review Meeting held on 10 April 2025 by Secy DRDO.pdf
+- RECORD OF DISCUSSION TECHNICAL REVIEW MEETING NOTICE, 07 April 2025 (1).pdf
+- MEETING NOTICE - 13th JWG meeting between India and Nepal.pdf
+- Agenda Points for Joint Venture Meeting at IHQ MoD on 04 March 2025.pdf
+- DO Letter Integrated HQ of MoD dated 3 March.pdf
+- Collegiate Meeting Notice & Action Points MoD 24 March.pdf
+- Letter to the Raksha Mantri Office Dated 26 Feb 2025.pdf
+- Alleged Case of Sexual Harassment by Senior Army Officer.pdf
+- Agenda Points of Meeting of Dept of Defence held at 11March 25.html
+- Action Points of Meeting of Dept of Defence held at 10March 25.html
+- Agenda Points of Meeting of External Affairs Dept 10 March 25.pdf.html
+
+OCR TEXT FROM EMBEDDED DECOY LETTER / LOGIN IMAGE:
+  RESTRICTED
+  Govt of India, Ministry of Defence
+  Principal Director,
+  Delhi Cantt-110010
+  Tele: 522-2482401
+  24 Apr 25
+
+  To
+  Ministry of Defence Rakhsha Sampada Bhawan
+  Dehli Cantt-110010
+  Sena Bhawan,
+  Ministry of Defence
+  Delhi Cantt-110010.
+
+  SUB: - Threat Alert: Implementation of CCS decision in respect of
+  Closure of 39 Ministry of Defense - India's Response Measures to Pahalgam Attack.
+
+  Confirm Your Identity
+  Sign in with your connected Email account
+  to access shared document
+
+The content of the document is masked and the link embedded within the document is the primary vector
+for the attack. If clicked, it leads to a fake login page which is part of a social engineering effort
+to lure individuals.
+
+The embedded URL triggered is:
+  hxxps://jkpolice[.]gov[.]in[.]kashmirattack[.]exposed/service/
+
+The domain mimics the legitimate Jammu & Kasmir Police (jkpolice[.]gov[.]in), an official Indian police
+website, but the fake one introduces a subdomain kashmirattack[.]exposed.
+
+OCR TEXT FROM FAKE GOVERNMENT LOGIN PAGE:
+  Pahalgam Terror Attack Updates Encrypted.pdf
+  gov.in
+  Enter Details to Access Document
+
+The addition of "kashmirattack" indicates a thematic connection to the sensitive geopolitical issue.
+Once the government credentials are entered for @gov.in or @nic.in, they are sent directly back to
+the host. Pivoting on the author's name, multiple such phishing documents were observed.
+
+=== POWERPOINT PPAM DROPPER ===
+
+A PowerPoint add-on file with the same name as the phishing document
+"Report & Update Regarding Pahalgam Terror Attack.ppam" has been identified which contains malicious macros.
+It extracts both the embedded files into a hidden directory under user's profile with a dynamic name,
+determines the payload based on the Windows version and eventually opens the decoy file with the same
+phishing URL embedded along with executing the Crimson RAT payload.
+
+=== CRIMSON RAT ===
+
+The final Crimson RAT dropped has internal name "jnmxrvt hcsm.exe" and dropped as "WEISTT.jpg" with
+similar PDB convention:
+  C:\jnmhxrv cstm\jnmhxrv cstm\obj\Debug\jnmhxrv cstm.pdb
+
+All three RAT payloads have compilation timestamp on 2025-04-21, just before the Pahalgam terror attack.
+As usual the hardcoded default IP is present as a decoy and the actual C2 after decoding is:
+  93.127.133[.]58
+
+SUPPORTED COMMAND LIST:
+  procl / getavs  - Get a list of all processes
+  endpo           - Kill process based on PID
+  scrsz           - Set screen size to capture
+  delt            - Delete file
+  file            - Get file information (Name, Creation Time, Size)
+  runf            - Download the file from C2
+  afile           - Exfiltrate the file to C2
+  listf           - Get the list of files in a directory
+  dowr            - Download file from C2 (No execution)
+  fles            - Search files based on extension
+  fldr            - Get the list of folders in a directory
+  dowf            - Exfiltrate file to C2 with additional information
+  cnls            - Execute command
+  scren           - Get screenshot
+  thumb           - Get a thumbnail of the image as GIF with size of 200x150
+  putsrt          - Set persistence via Run registry key
+  udlt            - Download & execute file from C2 with 'vdhairtn' name
+  cscreen         - Get screenshots continuously
+  dirs            - Get all disk drives
+  stops           - Stop uploading, downloading and screen capture
+  filsz           - Stop screen capture
+  info            - Get machine info (Computer name, username, IP, OS name, etc.)
+
+=== INFRASTRUCTURE AND ATTRIBUTION ===
+
+The phishing domains identified through hunting have the creation day just one or two days after the
+documents were created.
+
+PHISHING DOMAINS:
+  jkpolice[.]gov[.]in[.]kashmirattack[.]exposed
+  iaf[.]nic[.]in[.]ministryofdefenceindia[.]org
+  email[.]gov[.]in[.]ministryofdefenceindia[.]org
+  email[.]gov[.]in[.]departmentofdefenceindia[.]link
+  email[.]gov[.]in[.]departmentofdefence[.]de
+  email[.]gov[.]in[.]briefcases[.]email
+  email[.]gov[.]in[.]modindia[.]link
+  email[.]gov[.]in[.]defenceindia[.]ltd
+  email[.]gov[.]in[.]indiadefencedepartment[.]link
+  email[.]gov[.]in[.]departmentofspace[.]info
+  email[.]gov[.]in[.]indiangov[.]download
+  indianarmy[.]nic[.]in[.]departmentofdefence[.]de
+  indianarmy[.]nic[.]in[.]ministryofdefenceindia[.]org
+  email[.]gov[.]in[.]indiandefence[.]work
+  email[.]gov[.]in[.]indiangov[.]download
+  email[.]gov[.]in[.]drdosurvey[.]info
+
+PHISHING URLS:
+  hxxps://iaf[.]nic[.]in[.]ministryofdefenceindia[.]org/publications/d
+  hxxps://jkpolice[.]gov[.]in[.]kashmiraxxack[.]exposed/service/ho
+  hxxps://email[.]gov[.]in[.]ministryofdefenceindia[.]org/service/ho
+  hxxps://email[.]gov[.]in[.]departmentofdefenceindia[.]link/servic
+  hxxps://email[.]gov[.]in[.]departmentofdefence[.]de/service/hom
+  hxxps://email[.]gov[.]in[.]indiangov[.]download/service/home/
+  hxxps://indianarmy[.]nic[.]in[.]departmentofdefence[.]de/publica
+  hxxps://indianarmy[.]nic[.]in[.]ministryofdefenceindia[.]org/publ
+  hxxps://email[.]gov[.]in[.]briefcases[.]email/service/home/
+  hxxps://email[.]gov[.]in[.]modindia[.]link/service/home/
+  hxxps://email[.]gov[.]in[.]defenceindia[.]ltd/service/home/
+  hxxps://email[.]gov[.]in[.]indiadefencedepartment[.]link/service/
+  hxxps://email[.]gov[.]in[.]departmentofspace[.]info/service/hom
+  hxxps://email[.]gov[.]in[.]indiandefence[.]work/service/home/
+
+=== POTENTIAL IMPACT: GEOPOLITICAL AND CYBERSECURITY IMPLICATIONS ===
+
+This kind of attack is typical in hacktivism, where the goal is to create chaos or spread a political
+message by exploiting sensitive or emotionally charged issues. In this case, the threat actor is
+exploiting existing tensions surrounding Kashmir to maximize the impact of their campaign and extract
+intelligence around these issues.
+
+The suspicious domains are part of a phishing and disinformation infrastructure consistent with tactics
+previously used by APT36 (Transparent Tribe) that has a long history of targeting:
+  Indian military personnel
+  Government agencies
+  Defense and research organizations
+  Activists and journalists focused on Kashmir
+
+PPAM for initial access has been used since many years to embed malicious executables as OLE objects.
+Domain impersonation to create deceptive URLs that mimic Indian government, or military infrastructure
+has been seen consistently since last year. They often exploit sensitive topics like Kashmir conflict,
+border skirmishes, and military movements to create lures for spear-phishing campaigns. Hence these
+campaigns are attributed to APT36 with high confidence, to have involved delivering Crimson RAT,
+hidden behind fake documents or malicious links embedded in spoofed domains.
+
+The combination of a geopolitical theme and cybersecurity tactics suggests that this document is part of
+a broader disinformation campaign. The reference to Kashmir, a region with longstanding political and
+territorial disputes, indicates the attacker's intention to exploit sensitive topics to stir unrest
+or create division.
+
+IMPACT CATEGORIES:
+  Disruption of Sensitive Operations: If an official or government worker were to interact with this
+  document, it could compromise their personal or organizational security.
+
+  Information Operations: The document could lead to the exposure of sensitive documents or the
+  dissemination of false information, thereby creating confusion and distrust among the public.
+
+  Espionage and Data Breaches: The phishing attempt could ultimately lead to the theft of sensitive
+  data or the deployment of malware within the target's network, paving the way for further exploitation.
+
+=== RECOMMENDATIONS ===
+
+1. Do not open PDF attachments from unknown senders, especially those referencing sensitive geopolitical events.
+2. Verify document authenticity through official channels before entering credentials.
+3. Block the listed phishing domains and C2 IP (93.127.133.58) at perimeter firewalls.
+4. Enable macro blocking policies for Office/PowerPoint files received via email.
+5. Monitor for outbound connections to 93.127.133.58 or the listed phishing domains.
+6. Deploy endpoint detection for WEISTT.jpg execution and hidden directory creation under user profile.
+7. Hunt for PDB path pattern: jnmhxrv cstm in process memory dumps.
+8. Report suspicious Pahalgam-themed documents to CERT-In.
+
+
+IOCs
+Phishing Documents (hashes)
+c4fb60217e3d43eac92074c45228506a
+172fff2634545cf59d59c179d139e0aa
+7b08580a4f6995f645a5bf8addbefa68
+1b71434e049fb8765d528ecabd722072
+c4f591cad9d158e2fbb0ed6425ce3804
+5f03629508f46e822cf08d7864f585d3
+f5cd5f616a482645bbf8f4c51ee38958
+fa2c39adbb0ca7aeab5bc5cd1ffb2f08
+00cd306f7cdcfe187c561dd42ab40f33
+ca27970308b2fdeaa3a8e8e53c86cd3e
+PPAM/XLAM
+d946e3e94fec670f9e47aca186ecaabe
+e18c4172329c32d8394ba0658d5212c2
+2fde001f4c17c8613480091fa48b55a0
+c1f4c9f969f955dec2465317b526b600
+Crimson RAT
+026e8e7acb2f2a156f8afff64fd54066
+fb64c22d37c502bde55b19688d40c803
+70b8040730c62e4a52a904251fa74029
+3efec6ffcbfe79f71f5410eb46f1c19e
+b03211f6feccd3a62273368b52f6079d
+93.127.133.58 (Ports - 1097, 17241, 19821, 21817, 23221, 27425)
+104.129.27.14 (Ports - 8108, 16197, 19867, 28784, 30123)

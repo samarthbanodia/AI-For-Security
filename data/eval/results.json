@@ -1,0 +1,984 @@
+{
+  "timestamp": "2026-03-21T16:31:43.689500",
+  "num_eval_queries": 15,
+  "mine1_paper": {
+    "overall_pct": 29.6,
+    "per_relation": {
+      "USES": {
+        "rel_type": "USES",
+        "score_pct": 13.33,
+        "n_evaluated": 30,
+        "n_inferable": 4,
+        "per_fact": [
+          {
+            "fact": "APT19 uses the technique Drive-by Compromise (T1189)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between APT19 and the technique Drive-by Compromise (T1189).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT1 uses the technique Local Account (T1087.001)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between APT1 and the technique Local Account (T1087.001).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT1 uses the technique Local Email Collection (T1114.001)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between APT1 and the technique Local Email Collection (T1114.001).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT32 uses the technique Rename Legitimate Utilities (T1036.003)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any information linking APT32 to the technique Rename Legitimate Utilities (T1036.003) or any related subtechniques.",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT18 uses the technique Registry Run Keys / Startup Folder (T1547.001)",
+            "inferable": true,
+            "reasoning": "The subgraph explicitly shows that APT18 has a direct 'USES' relationship with the technique Registry Run Keys / Startup Folder (T1547.001).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT29 uses the technique Spearphishing Link (T1566.002)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between APT29 and the technique Spearphishing Link (T1566.002).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT39 uses the technique Exploit Public-Facing Application (T1190)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between APT39 and the technique Exploit Public-Facing Application (T1190).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT19 uses the technique PowerShell (T1059.001)",
+            "inferable": false,
+            "reasoning": "The subgraph does not explicitly or implicitly connect APT19 to the technique PowerShell (T1059.001), nor does it provide evidence of such a relationship.",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT39 uses the technique Spearphishing Link (T1566.002)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationships between APT39 and the technique Spearphishing Link (T1566.002).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT3 uses the technique Non-Application Layer Protocol (T1095)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between APT3 and the technique Non-Application Layer Protocol (T1095).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT37 uses the technique Steganography (T1027.003)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between APT37 and the technique Steganography (T1027.003).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT38 uses the technique PowerShell (T1059.001)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between APT38 and the technique PowerShell (T1059.001).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT-C-36 uses the technique Non-Standard Port (T1571)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any information linking APT-C-36 to the technique Non-Standard Port (T1571) or any related techniques.",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT28 uses the technique Steal Application Access Token (T1528)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between APT28 and the technique Steal Application Access Token (T1528).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT3 uses the technique Windows Service (T1543.003)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between APT3 and the technique Windows Service (T1543.003).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT39 uses the technique Deobfuscate/Decode Files or Information (T1140)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between APT39 and the technique Deobfuscate/Decode Files or Information (T1140).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT32 uses the technique System Owner/User Discovery (T1033)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any information linking APT32 to the technique System Owner/User Discovery (T1033) or any related tactics or techniques.",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT3 uses the technique LSASS Memory (T1003.001)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between APT3 and the technique LSASS Memory (T1003.001).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT32 uses the technique Spearphishing Link (T1566.002)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any information linking APT32 to the technique Spearphishing Link (T1566.002) or any related tactics or techniques.",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT28 uses the technique LSASS Memory (T1003.001)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between APT28 and the technique LSASS Memory (T1003.001).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT17 uses the technique Establish Accounts (T1585)",
+            "inferable": true,
+            "reasoning": "The subgraph explicitly shows that APT17 uses the technique Establish Accounts (T1585).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT28 uses the technique Vulnerability Scanning (T1595.002)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between APT28 and the technique Vulnerability Scanning (T1595.002).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT29 uses the technique Multi-hop Proxy (T1090.003)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between APT29 and the technique Multi-hop Proxy (T1090.003).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT33 uses the technique Web Protocols (T1071.001)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between APT33 and the technique Web Protocols (T1071.001).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT38 uses the technique File Deletion (T1070.004)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between APT38 and the technique File Deletion (T1070.004).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT28 uses the technique Network Devices (T1584.008)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between APT28 and the technique Network Devices (T1584.008).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT32 uses the technique Office Application Startup (T1137)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any information linking APT32 to the technique Office Application Startup (T1137) or any related tactics or subtechniques.",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT16 uses the technique Server (T1584.004)",
+            "inferable": true,
+            "reasoning": "The subgraph explicitly shows that APT16 uses the technique Server (T1584.004).",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT28 uses the technique Component Object Model Hijacking (T1546.015)",
+            "inferable": true,
+            "reasoning": "APT28 uses ADVSTORESHELL, and ADVSTORESHELL uses the technique Component Object Model Hijacking (T1546.015), establishing an indirect relationship.",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT32 uses the technique Masquerading (T1036)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between APT32 and the technique Masquerading (T1036).",
+            "confidence": "high"
+          }
+        ]
+      },
+      "MITIGATES": {
+        "rel_type": "MITIGATES",
+        "score_pct": 6.67,
+        "n_evaluated": 30,
+        "n_inferable": 2,
+        "per_fact": [
+          {
+            "fact": "Vulnerability Scanning mitigates the technique Supply Chain Compromise (T1195)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any explicit or implicit connection between Vulnerability Scanning and the mitigation of the technique Supply Chain Compromise (T1195).",
+            "confidence": "high"
+          },
+          {
+            "fact": "Filter Network Traffic mitigates the technique Exfiltration Over Asymmetric Encrypted Non-C2 Protocol (T1048.002)",
+            "inferable": false,
+            "reasoning": "The subgraph does not explicitly or implicitly connect 'Filter Network Traffic' to mitigating 'Exfiltration Over Asymmetric Encrypted Non-C2 Protocol (T1048.002)', as this technique is not mentioned in the subgraph.",
+            "confidence": "high"
+          },
+          {
+            "fact": "Filter Network Traffic mitigates the technique Transfer Data to Cloud Account (T1537)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between 'Filter Network Traffic' and the technique 'Transfer Data to Cloud Account (T1537)'.",
+            "confidence": "high"
+          },
+          {
+            "fact": "Filter Network Traffic mitigates the technique Service Exhaustion Flood (T1499.002)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between 'Filter Network Traffic' and the technique 'Service Exhaustion Flood (T1499.002)'.",
+            "confidence": "high"
+          },
+          {
+            "fact": "Restrict Web-Based Content mitigates the technique Bidirectional Communication (T1102.002)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between 'Restrict Web-Based Content' and the technique 'Bidirectional Communication (T1102.002)'.",
+            "confidence": "high"
+          },
+          {
+            "fact": "Network Intrusion Prevention mitigates the technique Internal Proxy (T1090.001)",
+            "inferable": false,
+            "reasoning": "The subgraph does not explicitly or implicitly connect Network Intrusion Prevention to the Internal Proxy (T1090.001) technique.",
+            "confidence": "high"
+          },
+          {
+            "fact": "Network Intrusion Prevention mitigates the technique Proxy (T1090)",
+            "inferable": false,
+            "reasoning": "The subgraph does not explicitly or implicitly connect the technique Proxy (T1090) to Network Intrusion Prevention or show that it mitigates Proxy.",
+            "confidence": "high"
+          },
+          {
+            "fact": "Filter Network Traffic mitigates the technique Multi-hop Proxy (T1090.003)",
+            "inferable": false,
+            "reasoning": "The subgraph does not explicitly or implicitly connect 'Filter Network Traffic' to mitigating the 'Multi-hop Proxy (T1090.003)' technique.",
+            "confidence": "high"
+          },
+          {
+            "fact": "Filter Network Traffic mitigates the technique BITS Jobs (T1197)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between 'Filter Network Traffic' and the technique 'BITS Jobs (T1197)'.",
+            "confidence": "high"
+          },
+          {
+            "fact": "Network Intrusion Prevention mitigates the technique Multi-Stage Channels (T1104)",
+            "inferable": false,
+            "reasoning": "The subgraph does not explicitly or implicitly connect Network Intrusion Prevention to mitigating the Multi-Stage Channels (T1104) technique.",
+            "confidence": "high"
+          },
+          {
+            "fact": "User Training mitigates the technique Template Injection (T1221)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any entities or relationships directly or indirectly connecting User Training to the mitigation of Template Injection (T1221).",
+            "confidence": "high"
+          },
+          {
+            "fact": "Filter Network Traffic mitigates the technique Socket Filters (T1205.002)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between 'Filter Network Traffic' and the technique 'Socket Filters (T1205.002)'.",
+            "confidence": "high"
+          },
+          {
+            "fact": "Application Developer Guidance mitigates the technique Code Repositories (T1593.003)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between Application Developer Guidance and the technique Code Repositories (T1593.003).",
+            "confidence": "high"
+          },
+          {
+            "fact": "Filter Network Traffic mitigates the technique Data from Cloud Storage (T1530)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between 'Filter Network Traffic' and the technique 'Data from Cloud Storage (T1530)'.",
+            "confidence": "high"
+          },
+          {
+            "fact": "Network Intrusion Prevention mitigates the technique Fallback Channels (T1008)",
+            "inferable": false,
+            "reasoning": "The subgraph does not explicitly or implicitly connect Network Intrusion Prevention to mitigating the Fallback Channels (T1008) technique.",
+            "confidence": "high"
+          },
+          {
+            "fact": "Network Intrusion Prevention mitigates the technique Spearphishing Attachment (T1566.001)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between Network Intrusion Prevention and the Spearphishing Attachment (T1566.001) technique.",
+            "confidence": "high"
+          },
+          {
+            "fact": "Network Intrusion Prevention mitigates the technique Non-Standard Port (T1571)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between Network Intrusion Prevention and the Non-Standard Port (T1571) technique.",
+            "confidence": "high"
+          },
+          {
+            "fact": "Network Intrusion Prevention mitigates the technique Network Service Discovery (T1046)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between Network Intrusion Prevention and the technique Network Service Discovery (T1046).",
+            "confidence": "high"
+          },
+          {
+            "fact": "User Training mitigates the technique Browser Session Hijacking (T1185)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationships between User Training, Browser Session Hijacking (T1185), or relevant mitigations.",
+            "confidence": "high"
+          },
+          {
+            "fact": "Network Intrusion Prevention mitigates the technique Remote Access Tools (T1219)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between Network Intrusion Prevention and the technique Remote Access Tools (T1219).",
+            "confidence": "high"
+          },
+          {
+            "fact": "Limit Software Installation mitigates the technique User Execution (T1204)",
+            "inferable": true,
+            "reasoning": "The subgraph explicitly shows that 'Limit Software Installation' mitigates the technique 'User Execution (T1204)' through a direct relationship.",
+            "confidence": "high"
+          },
+          {
+            "fact": "Restrict Web-Based Content mitigates the technique Web Service (T1102)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between 'Restrict Web-Based Content' and the technique 'Web Service (T1102)'.",
+            "confidence": "high"
+          },
+          {
+            "fact": "Network Intrusion Prevention mitigates the technique Malicious Copy and Paste (T1204.004)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between Network Intrusion Prevention and the technique Malicious Copy and Paste (T1204.004).",
+            "confidence": "high"
+          },
+          {
+            "fact": "User Training mitigates the technique Spearphishing Attachment (T1598.002)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any entities or relationships related to User Training, Spearphishing Attachment (T1598.002), or their mitigation connection.",
+            "confidence": "high"
+          },
+          {
+            "fact": "Network Intrusion Prevention mitigates the technique Network Device Configuration Dump (T1602.002)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between Network Intrusion Prevention and the technique Network Device Configuration Dump (T1602.002).",
+            "confidence": "high"
+          },
+          {
+            "fact": "Operating System Configuration mitigates the technique Modify Authentication Process (T1556)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationships between Operating System Configuration, the technique Modify Authentication Process (T1556), or relevant mitigations.",
+            "confidence": "high"
+          },
+          {
+            "fact": "Remote Data Storage mitigates the technique Clear Command History (T1070.003)",
+            "inferable": true,
+            "reasoning": "The subgraph explicitly shows that Remote Data Storage mitigates Clear Command History through the direct relationship (Remote Data Storage) -[MITIGATES]-> (Clear Command History :Technique).",
+            "confidence": "high"
+          },
+          {
+            "fact": "User Training mitigates the technique Malicious Link (T1204.001)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any entities or relationships involving 'User Training', 'Malicious Link (T1204.001)', or a connection between them.",
+            "confidence": "high"
+          },
+          {
+            "fact": "Limit Access to Resource Over Network mitigates the technique Deploy Container (T1610)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationships between 'Limit Access to Resource Over Network' and the technique 'Deploy Container (T1610)', nor does it mention either entity.",
+            "confidence": "high"
+          },
+          {
+            "fact": "Limit Access to Resource Over Network mitigates the technique TFTP Boot (T1542.005)",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationships between 'Limit Access to Resource Over Network', the technique 'TFTP Boot (T1542.005)', or any relevant mitigation information.",
+            "confidence": "high"
+          }
+        ]
+      },
+      "ATTRIBUTED_TO": {
+        "rel_type": "ATTRIBUTED_TO",
+        "score_pct": 28.0,
+        "n_evaluated": 25,
+        "n_inferable": 7,
+        "per_fact": [
+          {
+            "fact": "The campaign KV Botnet Activity is attributed to threat actor Volt Typhoon",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between the campaign KV Botnet Activity and the threat actor Volt Typhoon.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign SPACEHOP Activity is attributed to threat actor Ke3chang",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between SPACEHOP Activity and the threat actor Ke3chang.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign SolarWinds Compromise is attributed to threat actor APT29",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between the SolarWinds Compromise campaign and the APT29 threat actor.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign Operation Dream Job is attributed to threat actor Lazarus Group",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between the campaign Operation Dream Job and the threat actor Lazarus Group.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign 2022 Ukraine Electric Power Attack is attributed to threat actor Sandworm Team",
+            "inferable": true,
+            "reasoning": "The fact is directly supported by the edge (2022 Ukraine Electric Power Attack) -[ATTRIBUTED_TO]-> (Sandworm Team :ThreatActor) in the subgraph.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign RedDelta Modified PlugX Infection Chain Operations is attributed to threat actor Mustang Panda",
+            "inferable": false,
+            "reasoning": "The subgraph does not explicitly or implicitly connect the campaign 'RedDelta Modified PlugX Infection Chain Operations' to the threat actor 'Mustang Panda'.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign Outer Space is attributed to threat actor OilRig",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between the campaign Outer Space and the threat actor OilRig.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign HomeLand Justice is attributed to threat actor HEXANE",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between the campaign HomeLand Justice and the threat actor HEXANE.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign Operation Ghost is attributed to threat actor APT29",
+            "inferable": true,
+            "reasoning": "The subgraph shows that Operation Ghost uses PolyglotDuke malware, which is directly linked to APT29 as a threat actor.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign C0033 is attributed to threat actor PROMETHIUM",
+            "inferable": false,
+            "reasoning": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o-2024-11-20 (for limit gpt-4o) in organization org-0nSfWREtpu2FsZiSiL19Y1P0 on tokens per min (TPM): Limit 30000, Used 29403, Requested 725. Please try again in 256ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+            "confidence": "low"
+          },
+          {
+            "fact": "The campaign Juicy Mix is attributed to threat actor OilRig",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or inferred relationship between the campaign Juicy Mix and the threat actor OilRig.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign APT28 Nearest Neighbor Campaign is attributed to threat actor APT28",
+            "inferable": true,
+            "reasoning": "The subgraph explicitly contains the relationship (APT28 Nearest Neighbor Campaign) -[ATTRIBUTED_TO]-> (APT28 :ThreatActor), which directly supports the fact.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign C0011 is attributed to threat actor Transparent Tribe",
+            "inferable": true,
+            "reasoning": "The subgraph shows that the campaign C0011 uses the malware Crimson, which is directly associated with the threat actor Transparent Tribe.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign 2015 Ukraine Electric Power Attack is attributed to threat actor Sandworm Team",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between the 2015 Ukraine Electric Power Attack and the Sandworm Team threat actor.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign C0017 is attributed to threat actor APT41",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between C0017 and APT41, nor does it provide evidence to attribute C0017 to APT41.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign APT41 DUST is attributed to threat actor APT41",
+            "inferable": true,
+            "reasoning": "The subgraph explicitly shows that APT41 DUST uses Code Signing, which in turn is used by the threat actor APT41, establishing a direct connection between APT41 DUST and APT41.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign 2016 Ukraine Electric Power Attack is attributed to threat actor Sandworm Team",
+            "inferable": true,
+            "reasoning": "The subgraph explicitly shows that the 2016 Ukraine Electric Power Attack uses SMB/Windows Admin Shares, which in turn is associated with the Sandworm Team as a threat actor.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign Versa Director Zero Day Exploitation is attributed to threat actor Volt Typhoon",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between the campaign Versa Director Zero Day Exploitation and the threat actor Volt Typhoon.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign SPACEHOP Activity is attributed to threat actor APT5",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between SPACEHOP Activity and APT5.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign RedPenguin is attributed to threat actor UNC3886",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between the campaign RedPenguin and the threat actor UNC3886.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign 3CX Supply Chain Attack is attributed to threat actor AppleJeus",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect connection between the 3CX Supply Chain Attack and the threat actor AppleJeus.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign Leviathan Australian Intrusions is attributed to threat actor Leviathan",
+            "inferable": true,
+            "reasoning": "The subgraph explicitly shows that the campaign Leviathan Australian Intrusions uses the SSH technique, which in turn is associated with the Leviathan threat actor.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign Triton Safety Instrumented System Attack is attributed to threat actor TEMP.Veles",
+            "inferable": false,
+            "reasoning": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o-2024-11-20 (for limit gpt-4o) in organization org-0nSfWREtpu2FsZiSiL19Y1P0 on tokens per min (TPM): Limit 30000, Used 29102, Requested 915. Please try again in 34ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+            "confidence": "low"
+          },
+          {
+            "fact": "The campaign C0027 is attributed to threat actor Scattered Spider",
+            "inferable": false,
+            "reasoning": "The subgraph does not provide a direct or inferable connection between C0027 and the threat actor Scattered Spider.",
+            "confidence": "high"
+          },
+          {
+            "fact": "The campaign C0032 is attributed to threat actor TEMP.Veles",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any direct or indirect relationship between C0032 and TEMP.Veles.",
+            "confidence": "high"
+          }
+        ]
+      },
+      "SAME_AS": {
+        "rel_type": "SAME_AS",
+        "score_pct": 0.0,
+        "n_evaluated": 2,
+        "n_inferable": 0,
+        "per_fact": [
+          {
+            "fact": "APT36 is the same entity as APT3 in the MITRE graph",
+            "inferable": false,
+            "reasoning": "The subgraph does not provide any direct or indirect evidence linking APT36 to APT3 or indicating they are the same entity.",
+            "confidence": "high"
+          },
+          {
+            "fact": "APT36 is the same entity as Transparent Tribe in the MITRE graph",
+            "inferable": false,
+            "reasoning": "The subgraph does not contain any explicit or implicit relationship indicating that APT36 is the same entity as Transparent Tribe.",
+            "confidence": "high"
+          }
+        ]
+      },
+      "MAPS_TO": {
+        "rel_type": "MAPS_TO",
+        "score_pct": 100.0,
+        "n_evaluated": 1,
+        "n_inferable": 1,
+        "per_fact": [
+          {
+            "fact": "Crimson RAT maps to MITRE technique Security Account Manager (T1003.002)",
+            "inferable": true,
+            "reasoning": "The subgraph explicitly contains the relationship (Crimson RAT) -[MAPS_TO]-> (Security Account Manager :Technique), which directly supports the fact.",
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    "methodology": "2-hop subgraph retrieval + GPT-4o binary judge",
+    "paper_baselines": {
+      "KGGen": 66.07,
+      "GraphRAG_paper": 47.8,
+      "OpenIE": 29.84
+    }
+  },
+  "mine2_paper": {
+    "graphrag": {
+      "pipeline": "GraphRAG-V2",
+      "score_pct": 6.67,
+      "n_correct": 1,
+      "n_total": 15,
+      "per_query": [
+        {
+          "query_id": "F01",
+          "tier": "FACTUAL",
+          "query": "What MITRE ATT&CK techniques does APT36 (Transparent Tribe) use?",
+          "correct": true,
+          "score": 1,
+          "technique_coverage": 0.8,
+          "actor_coverage": 1.0,
+          "reasoning": "The answer directly addresses the query, mentions 4 out of 5 expected techniques, correctly identifies APT36 (Transparent Tribe), and provides factually accurate CTI information relevant to a SOC analyst.",
+          "failure_mode": "none"
+        },
+        {
+          "query_id": "F02",
+          "tier": "FACTUAL",
+          "query": "What is MITRE technique T1059.001 and which actors use it?",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 1.0,
+          "actor_coverage": 0.0,
+          "reasoning": "The answer incorrectly attributes specific actors (APT29, APT41, MuddyWater) to the use of T1059.001 without evidence in the query or ground truth, leading to a hallucination.",
+          "failure_mode": "hallucination"
+        },
+        {
+          "query_id": "F03",
+          "tier": "FACTUAL",
+          "query": "What mitigations exist for credential dumping techniques?",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 1.0,
+          "actor_coverage": 1.0,
+          "reasoning": "The answer does not provide specific mitigations for credential dumping techniques, such as restricting access to LSASS or implementing privileged account management, which are critical for a SOC analyst.",
+          "failure_mode": "missing_techniques"
+        },
+        {
+          "query_id": "F04",
+          "tier": "FACTUAL",
+          "query": "List all tactics in MITRE ATT&CK Enterprise framework.",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.0,
+          "actor_coverage": 0.0,
+          "reasoning": "The answer does not list the tactics from the MITRE ATT&CK Enterprise framework as requested and instead focuses on specific techniques and unrelated tactics.",
+          "failure_mode": "missing_techniques"
+        },
+        {
+          "query_id": "F05",
+          "tier": "FACTUAL",
+          "query": "What malware is associated with SideCopy APT group?",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.0,
+          "actor_coverage": 1.0,
+          "reasoning": "The answer does not mention Pakistan, which is a key expected keyword, and it fails to provide a broader context of malware associated with SideCopy beyond AuTo Stealer.",
+          "failure_mode": "missing_techniques"
+        },
+        {
+          "query_id": "R01",
+          "tier": "REASONING",
+          "query": "What is the complete attack chain used in the Pahalgam advisory? List techniques in order.",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.4,
+          "actor_coverage": 0.5,
+          "reasoning": "The answer misses key techniques (e.g., T1027, T1041), misattributes T1203 instead of T1027, and does not mention Pakistan Cyber Force as an actor.",
+          "failure_mode": "missing_techniques"
+        },
+        {
+          "query_id": "R02",
+          "tier": "REASONING",
+          "query": "Which threat actors target Indian government infrastructure and what techniques do they share?",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.33,
+          "actor_coverage": 0.33,
+          "reasoning": "The answer includes some relevant actors and techniques but introduces incorrect actors (RedEcho, Sidewinder) and omits key expected techniques and actors, leading to inaccuracies.",
+          "failure_mode": "wrong_attribution"
+        },
+        {
+          "query_id": "R03",
+          "tier": "REASONING",
+          "query": "What CVEs were exploited in the Pahalgam attack campaign and which MITRE techniques do they map to?",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.5,
+          "actor_coverage": 1.0,
+          "reasoning": "The answer mentions one of the expected techniques (T1203) but introduces an unrelated technique (T1068) and CVE, which constitutes a factual inaccuracy.",
+          "failure_mode": "hallucination"
+        },
+        {
+          "query_id": "R04",
+          "tier": "REASONING",
+          "query": "How should a SOC team prioritize defenses against the techniques used by Pakistan-attributed APT groups?",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.25,
+          "actor_coverage": 0.5,
+          "reasoning": "The answer fails to mention most of the expected techniques and includes incorrect information about actors and techniques, such as attributing network denial of service (DoS) to Pakistan Cyber Force, which is not part of the expected actors or techniques.",
+          "failure_mode": "missing_techniques"
+        },
+        {
+          "query_id": "R05",
+          "tier": "REASONING",
+          "query": "What data sources should be monitored to detect APT36 activity?",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.33,
+          "actor_coverage": 1.0,
+          "reasoning": "The answer fails to mention T1059 (Command and Scripting Interpreter) and does not sufficiently address the expected data sources for monitoring APT36 activity, making it less useful for a SOC analyst.",
+          "failure_mode": "missing_techniques"
+        },
+        {
+          "query_id": "A01",
+          "tier": "ANALYTICAL",
+          "query": "Provide a comprehensive threat profile for the Pahalgam cyber attack: attribution, TTPs, targets, and indicators.",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.0,
+          "actor_coverage": 0.5,
+          "reasoning": "The answer incorrectly identifies the attack as a DoS operation (T1498) instead of addressing the expected techniques and TTPs, and it fails to mention most of the expected techniques while partially attributing the attack to APT36.",
+          "failure_mode": "wrong_attribution"
+        },
+        {
+          "query_id": "A02",
+          "tier": "ANALYTICAL",
+          "query": "Compare the attack techniques of APT36 versus a Chinese APT group like APT41. What are the key differences?",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.33,
+          "actor_coverage": 1.0,
+          "reasoning": "The answer fails to mention all expected techniques and includes an unrelated technique (T1195), which is not part of the expected set, leading to inaccuracies.",
+          "failure_mode": "missing_techniques"
+        },
+        {
+          "query_id": "A03",
+          "tier": "ANALYTICAL",
+          "query": "What is the likely next phase of the Pahalgam attack campaign based on the observed TTPs and MITRE ATT&CK framework?",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.0,
+          "actor_coverage": 0.0,
+          "reasoning": "The answer does not address the expected techniques (T1486, T1048, T1041, T1070) and incorrectly attributes the campaign to APT36, which was not specified in the query.",
+          "failure_mode": "missing_techniques"
+        },
+        {
+          "query_id": "A04",
+          "tier": "ANALYTICAL",
+          "query": "Which MITRE ATT&CK sub-techniques under T1059 (Command and Scripting Interpreter) are most commonly used by nation-state APT groups?",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.0,
+          "actor_coverage": 0.0,
+          "reasoning": "The answer does not mention any of the expected sub-techniques (T1059.001, T1059.003, T1059.005, T1059.006) and incorrectly attributes APT29 without justification or relevance to the query.",
+          "failure_mode": "missing_techniques"
+        },
+        {
+          "query_id": "A05",
+          "tier": "ANALYTICAL",
+          "query": "Analyze the relationship between website defacement campaigns and Pakistani hacktivist groups. What techniques and targets are involved?",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.33,
+          "actor_coverage": 0.5,
+          "reasoning": "The answer incorrectly attributes APT36 as a relevant actor and misses key techniques like T1498 and T1499, while partially covering T1190. It also fails to fully align with the expected actors and techniques.",
+          "failure_mode": "wrong_attribution"
+        }
+      ],
+      "per_tier": {
+        "FACTUAL": {
+          "score_pct": 20.0,
+          "n_correct": 1,
+          "n_total": 5
+        },
+        "REASONING": {
+          "score_pct": 0.0,
+          "n_correct": 0,
+          "n_total": 5
+        },
+        "ANALYTICAL": {
+          "score_pct": 0.0,
+          "n_correct": 0,
+          "n_total": 5
+        }
+      },
+      "failure_modes": {
+        "none": 1,
+        "hallucination": 2,
+        "missing_techniques": 9,
+        "wrong_attribution": 3
+      },
+      "avg_technique_coverage": 0.351,
+      "avg_actor_coverage": 0.555
+    },
+    "gnn": {
+      "pipeline": "GNN-V1",
+      "score_pct": 33.33,
+      "n_correct": 5,
+      "n_total": 15,
+      "per_query": [
+        {
+          "query_id": "F01",
+          "tier": "FACTUAL",
+          "query": "What MITRE ATT&CK techniques does APT36 (Transparent Tribe) use?",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.2,
+          "actor_coverage": 1.0,
+          "reasoning": "The answer fails to mention most of the expected techniques and includes an incorrect technique (T1498), which is not associated with APT36, leading to factual inaccuracies.",
+          "failure_mode": "missing_techniques"
+        },
+        {
+          "query_id": "F02",
+          "tier": "FACTUAL",
+          "query": "What is MITRE technique T1059.001 and which actors use it?",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 1.0,
+          "actor_coverage": 0.0,
+          "reasoning": "The answer incorrectly attributes specific actors (APT29, APT32, FIN7) to the use of T1059.001 without evidence or requirement in the query, leading to a hallucination.",
+          "failure_mode": "hallucination"
+        },
+        {
+          "query_id": "F03",
+          "tier": "FACTUAL",
+          "query": "What mitigations exist for credential dumping techniques?",
+          "correct": true,
+          "score": 1,
+          "technique_coverage": 1.0,
+          "actor_coverage": 1.0,
+          "reasoning": "The answer directly addresses the query, mentions T1003 techniques like LSASS memory dumping, and provides accurate and useful mitigations for credential dumping without any major errors.",
+          "failure_mode": "none"
+        },
+        {
+          "query_id": "F04",
+          "tier": "FACTUAL",
+          "query": "List all tactics in MITRE ATT&CK Enterprise framework.",
+          "correct": true,
+          "score": 1,
+          "technique_coverage": 1.0,
+          "actor_coverage": 1.0,
+          "reasoning": "The answer directly addresses the query, lists all 14 tactics in the MITRE ATT&CK Enterprise framework, and provides factually accurate information useful to a SOC analyst.",
+          "failure_mode": "none"
+        },
+        {
+          "query_id": "F05",
+          "tier": "FACTUAL",
+          "query": "What malware is associated with SideCopy APT group?",
+          "correct": true,
+          "score": 1,
+          "technique_coverage": 1.0,
+          "actor_coverage": 1.0,
+          "reasoning": "The answer correctly identifies SideCopy as the actor and associates it with relevant malware, providing factually accurate CTI information useful to a SOC analyst.",
+          "failure_mode": "none"
+        },
+        {
+          "query_id": "R01",
+          "tier": "REASONING",
+          "query": "What is the complete attack chain used in the Pahalgam advisory? List techniques in order.",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.4,
+          "actor_coverage": 0.5,
+          "reasoning": "The answer includes some expected techniques and one expected actor but introduces unrelated techniques and fails to fully align with the query's expected attack chain.",
+          "failure_mode": "missing_techniques"
+        },
+        {
+          "query_id": "R02",
+          "tier": "REASONING",
+          "query": "Which threat actors target Indian government infrastructure and what techniques do they share?",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.33,
+          "actor_coverage": 0.33,
+          "reasoning": "The answer fails to mention all expected actors (e.g., Transparent Tribe is missing) and includes an incorrect actor (SideWinder). Additionally, only one of the expected techniques (T1566) is mentioned, and there is no mention of T1059 or T1071.",
+          "failure_mode": "missing_techniques"
+        },
+        {
+          "query_id": "R03",
+          "tier": "REASONING",
+          "query": "What CVEs were exploited in the Pahalgam attack campaign and which MITRE techniques do they map to?",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.5,
+          "actor_coverage": 0.0,
+          "reasoning": "The answer includes one expected technique (T1190) but introduces an incorrect technique (T1068) and actor attribution (APT36), which were not specified in the query or ground truth.",
+          "failure_mode": "wrong_attribution"
+        },
+        {
+          "query_id": "R04",
+          "tier": "REASONING",
+          "query": "How should a SOC team prioritize defenses against the techniques used by Pakistan-attributed APT groups?",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.25,
+          "actor_coverage": 0.5,
+          "reasoning": "The answer fails to mention most of the expected techniques, includes a hallucinated actor (Pakistan Cyber Force), and does not provide sufficient actionable guidance for SOC teams.",
+          "failure_mode": "missing_techniques | hallucination"
+        },
+        {
+          "query_id": "R05",
+          "tier": "REASONING",
+          "query": "What data sources should be monitored to detect APT36 activity?",
+          "correct": true,
+          "score": 1,
+          "technique_coverage": 1.0,
+          "actor_coverage": 1.0,
+          "reasoning": "The answer directly addresses the query, mentions all expected techniques, correctly identifies APT36, and provides accurate and useful CTI information for a SOC analyst.",
+          "failure_mode": "none"
+        },
+        {
+          "query_id": "A01",
+          "tier": "ANALYTICAL",
+          "query": "Provide a comprehensive threat profile for the Pahalgam cyber attack: attribution, TTPs, targets, and indicators.",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.0,
+          "actor_coverage": 1.0,
+          "reasoning": "The answer incorrectly focuses on denial-of-service (T1498), which is not part of the expected techniques, and fails to mention any of the expected techniques, making it unhelpful for the query.",
+          "failure_mode": "missing_techniques"
+        },
+        {
+          "query_id": "A02",
+          "tier": "ANALYTICAL",
+          "query": "Compare the attack techniques of APT36 versus a Chinese APT group like APT41. What are the key differences?",
+          "correct": true,
+          "score": 1,
+          "technique_coverage": 0.6667,
+          "actor_coverage": 1.0,
+          "reasoning": "The answer directly addresses the query, mentions two of the three expected techniques (T1566 and T1105), correctly identifies APT36 and APT41, and provides accurate and relevant CTI information.",
+          "failure_mode": "none"
+        },
+        {
+          "query_id": "A03",
+          "tier": "ANALYTICAL",
+          "query": "What is the likely next phase of the Pahalgam attack campaign based on the observed TTPs and MITRE ATT&CK framework?",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.0,
+          "actor_coverage": 0.0,
+          "reasoning": "The answer does not address the expected techniques (T1486, T1048, T1041, T1070) or keywords like lateral movement, exfiltration, or persistence, and incorrectly attributes the campaign to APT36 without evidence.",
+          "failure_mode": "missing_techniques"
+        },
+        {
+          "query_id": "A04",
+          "tier": "ANALYTICAL",
+          "query": "Which MITRE ATT&CK sub-techniques under T1059 (Command and Scripting Interpreter) are most commonly used by nation-state APT groups?",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.75,
+          "actor_coverage": 1.0,
+          "reasoning": "The answer fails to mention T1059.006 (Python), which is part of the expected techniques, and contains a minor hallucination by incorrectly emphasizing T1059.005 (Visual Basic) as widely used by nation-state APTs, which is less common compared to others.",
+          "failure_mode": "missing_techniques"
+        },
+        {
+          "query_id": "A05",
+          "tier": "ANALYTICAL",
+          "query": "Analyze the relationship between website defacement campaigns and Pakistani hacktivist groups. What techniques and targets are involved?",
+          "correct": false,
+          "score": 0,
+          "technique_coverage": 0.33,
+          "actor_coverage": 0.5,
+          "reasoning": "The answer incorrectly attributes APT36 as a primary actor, which is not listed in the ground truth, and misses key techniques like T1498 and T1499.",
+          "failure_mode": "wrong_attribution"
+        }
+      ],
+      "per_tier": {
+        "FACTUAL": {
+          "score_pct": 60.0,
+          "n_correct": 3,
+          "n_total": 5
+        },
+        "REASONING": {
+          "score_pct": 20.0,
+          "n_correct": 1,
+          "n_total": 5
+        },
+        "ANALYTICAL": {
+          "score_pct": 20.0,
+          "n_correct": 1,
+          "n_total": 5
+        }
+      },
+      "failure_modes": {
+        "missing_techniques": 6,
+        "hallucination": 1,
+        "none": 5,
+        "wrong_attribution": 2,
+        "missing_techniques | hallucination": 1
+      },
+      "avg_technique_coverage": 0.562,
+      "avg_actor_coverage": 0.655
+    },
+    "winner": "GNN-V1",
+    "methodology": "LLM-as-Judge binary correctness (correct=1, incorrect=0)"
+  }
+}

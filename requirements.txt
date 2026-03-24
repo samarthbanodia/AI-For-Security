@@ -1,0 +1,52 @@
+# MITRE / STIX
+mitreattack-python>=3.0.4
+stix2>=3.0.1
+taxii2-client>=2.3.0
+
+# NLP / embeddings
+spacy>=3.7.4
+openai>=1.40.0
+anthropic>=0.34.0
+FlagEmbedding>=1.2.11
+sentence-transformers>=3.0.0
+
+# GNN / deep learning (pure PyTorch, no torch-geometric required)
+torch>=2.0.0
+
+# Graph algorithms (community detection, networkx)
+networkx>=3.0
+
+# Vector store
+pinecone>=5.0.0
+pinecone-text>=0.9.0
+
+# Graph database
+neo4j>=5.22.0
+
+# Entity resolution
+rapidfuzz>=3.9.3
+
+# Data / validation
+pydantic>=2.8.2
+pydantic-settings>=2.4.0
+python-dotenv>=1.0.1
+
+# PDF / document parsing
+pdfminer.six>=20231228
+beautifulsoup4>=4.12.3
+requests>=2.32.3
+
+# Async
+aiohttp>=3.10.5
+
+# Audit
+sqlalchemy>=2.0.31
+
+# CLI
+typer>=0.12.3
+rich>=13.7.1
+
+# Utils
+tqdm>=4.66.4
+numpy>=1.26.4
+scipy>=1.11.0

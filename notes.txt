@@ -1,0 +1,209 @@
+
+  - ATT&CK-KG paper (papers/attackg_paper.pdf) → the 5-class OWL ontology, the 6 relationship types (USES, MITIGATES, ATTRIBUTED_TO, etc.), 
+  CAPEC linking 
+  - cti-kb repo (EricssonResearch) → the STIX parsing pattern, Neo4j MERGE import strategy, id lookup tables
+  - graphrag-cyber (existing) → the neo4j_client.py, fulltext index creation pattern
+
+  Module 2 — Report Graph
+
+  - CtiErRe paper (papers/peerj-cs-11-2769.pdf) → exact 7 entity types (TA/IS/AC/TO/MW/VUL/TOB) and 20 relationship types from Table 2      
+  - AttacKG paper (papers/paper363.pdf) → 2-pass extraction pipeline (entities then relationships), IoC deduplication, attack step
+  sequencing
+  - Threat-Intelligence-Knowledge-Graphs repo (imouiche) → STIX relationship naming conventions (CONDUCTED, DEPLOYED, ATTRIBUTED_TO)        
+  - graphrag-cyber (existing) → DocumentLoader, SentenceChunker, GPT4oExtractor base structure
+
+  Module 3 — Graph Fusion (most important)
+
+  - ATT&CK-KG paper → SAME_AS bridging concept, alert-to-technique linking
+  - graphrag-cyber (existing) → ttp_mapper.py BGE-M3 cosine similarity approach — directly extended
+  - CVE-KGRAG repo (Yuning-J) → CVE→Technique EXPLOITS relationship concept
+  - AttacKG paper → multi-hop attack chain reconstruction
+
+  Module 4a — GraphRAG
+
+  - microsoft/graphrag → Louvain communities, LLM community summarization, local/global retrieval modes
+  - graphrag-cyber (existing) → the entire existing retrieval stack (RRF, HyDE, ColBERT reranker, query router) — GraphRAGPipelineV2 extends
+   the existing GraphRAGPipeline
+
+  Module 4b — GNN
+
+  - viyer repo (pahalgam_gnn/core/gnn_model.py) → direct port of DualGraphGNN with scatter_add message passing, α=0.45 scoring
+  - CtiErRe paper → GCN training objective, LayerNorm, edge-type weighting
+  - viyer repo (core/config.py) → QUERY_ALPHA=0.45, GNN_OWN_WEIGHT=0.7, architecture dimensions
+
+  Module 5 — Evaluation
+
+  - viyer repo (mitre_automated_metrics.py, mitre_llm_judge.py, mitre_rag_vs_graph_comparison.py) → MRR/Hits@K framework, LLM judge
+  structure, head-to-head comparison
+  - AttacKG paper → technique coverage metric concept
+
+  ---
+  PART 2: Run Order
+
+  The REFERENCE.md file in graphrag-cyber/ has the full guide. The short version:
+
+  cd graphrag-cyber
+
+  # 0. Setup
+  pip install -r requirements.txt
+  python -m spacy download en_core_web_sm
+  # Start Neo4j on :7687 with password graphrag123
+  docker start neo4j
+
+  # 1. MITRE Graph (~5 min)
+  python run_pipeline.py --module 1
+
+  # 2. Report Extraction (~3 min per report, uses GPT-4o API)
+  python run_pipeline.py --module 2 --report-files data/reports/pahalgam_report.txt
+
+  # 3. Graph Fusion (~5 min, uses BGE-M3 for embeddings)
+  python run_pipeline.py --module 3
+
+  # 4a. GraphRAG setup (~10 min, uses GPT-4o for community summaries)
+  python run_pipeline.py --module 4 --module4-mode graphrag --graphrag-setup
+
+  # 4b. GNN training (~15-30 min on CPU)
+  python run_pipeline.py --module 4 --module4-mode gnn --gnn-train
+
+  # 5. Evaluation
+  python run_pipeline.py --module 5 --eval-mine1 --eval-mine2 --eval-judge
+
+  # Single query
+  python run_pipeline.py --query "What techniques were used in pahalgam attach for persistence use?" --pipeline-type graphrag
+
+
+
+  # One-time setup (run ONCE after M1-M3, or after adding new reports):
+  python run_graphrag.py --setup
+
+  # Ask a question (hybrid mode — default, best results):
+  python run_graphrag.py --query "What techniques does APT36 use?"
+
+----
+ # Train the GNN (run ONCE, or after graph changes):
+  python run_gnn.py --train
+
+  # Ask a question:
+  python run_gnn.py --query "What techniques does APT36 use?"
+
+  # Show model info + node type distribution:
+  python run_gnn.py --info
+
+  # Save answer to JSON:
+  python run_gnn.py --query "What malware does SideCopy deploy?" --output results/gnn_answer.json
+
+---
+
+  ---- cypher queries ----
+
+    MATCH (n)-[r]->(m)
+  RETURN n, r, m
+  LIMIT 300
+  \
+
+
+   // Everything — limit to 300 nodes for browser performance
+  MATCH (n)-[r]->(m)
+  RETURN n, r, m
+  LIMIT 300
+
+  // Just node counts per type
+  MATCH (n)
+  RETURN labels(n)[0] AS label, count(n) AS count
+  ORDER BY count DESC
+
+  // Just relationship counts per type
+  MATCH ()-[r]->()
+  RETURN type(r) AS relationship, count(r) AS count
+  ORDER BY count DESC
+
+  ---
+  See only the MITRE graph
+
+  MATCH (n)-[r]->(m)
+  WHERE n.source = 'MITRE_STIX' AND m.source = 'MITRE_STIX'
+  RETURN n, r, m
+  LIMIT 200
+
+  ---
+  See only the report graph
+
+  MATCH (n)-[r]->(m)
+  WHERE n.source = 'REPORT_NLP'
+  RETURN n, r, m
+  LIMIT 200
+
+  ---
+  See the combined graph (bridge edges connecting both)
+
+  // Nodes from both sides + the bridge edges between them
+  MATCH (a)-[r]->(b)
+  WHERE type(r) IN ['SAME_AS', 'MAPS_TO', 'OBSERVED_USING', 'ATTACK_CHAIN', 'EXPLOITS_TECHNIQUE']
+  RETURN a, r, b
+  LIMIT 200
+
+  ---
+  Search a word (fulltext search)
+
+  // Search techniques
+  CALL db.index.fulltext.queryNodes('technique_fulltext', 'phishing')
+  YIELD node, score
+  RETURN node.mitre_id, node.name, score
+  ORDER BY score DESC
+  LIMIT 20
+
+  // Search across ALL entity types (global fulltext index)
+  CALL db.index.fulltext.queryNodes('global_entity_fulltext', 'pakistan')
+  YIELD node, score
+  RETURN labels(node)[0] AS type, node.name, node.mitre_id, score
+  ORDER BY score DESC
+  LIMIT 20
+
+  // Search actors
+  CALL db.index.fulltext.queryNodes('actor_fulltext', 'APT36')
+  YIELD node, score
+  RETURN node.name, node.mitre_id, node.aliases_text, score
+  LIMIT 10
+
+  // Simple contains search (no index needed)
+  MATCH (n)
+  WHERE toLower(n.name) CONTAINS toLower('spear phishing')
+     OR toLower(n.description) CONTAINS toLower('spear phishing')
+  RETURN labels(n)[0] AS type, n.name, n.mitre_id
+  LIMIT 20
+
+  ---
+  Explore a specific actor
+
+  // APT36 full profile — what they use, what they target
+  MATCH (ta:ThreatActor)
+  WHERE ta.name CONTAINS 'APT36' OR 'APT36' IN ta.aliases
+  OPTIONAL MATCH (ta)-[:USES]->(tech:Technique)
+  OPTIONAL MATCH (ta)-[:USED_TECHNIQUE]->(tech2:Technique)
+  RETURN ta, collect(DISTINCT tech) + collect(DISTINCT tech2) AS techniques
+  LIMIT 1
+
+  // Visual graph of APT36 neighbourhood
+  MATCH path = (ta:ThreatActor)-[*1..2]-(related)
+  WHERE ta.name CONTAINS 'APT36'
+  RETURN path
+  LIMIT 100
+
+  ---
+  See the attack chain (Module 3 bridge)
+
+  // Full cross-graph path: report actor → campaign → malware → MITRE technique
+  MATCH path = (ta:ThreatActor)-[:CONDUCTED|USES|MAPS_TO*1..3]->(tech:Technique)
+  WHERE ta.source = 'REPORT_NLP'
+  RETURN path
+  LIMIT 50
+
+  // Who SAME_AS whom (entity resolution bridges)
+  MATCH (report_node)-[r:SAME_AS]->(mitre_node)
+  RETURN labels(report_node)[0] AS type,
+         report_node.name AS report_name,
+         mitre_node.name AS mitre_name,
+         mitre_node.mitre_id,
+         r.confidence,
+         r.match_method
+  ORDER BY r.confidence DESC

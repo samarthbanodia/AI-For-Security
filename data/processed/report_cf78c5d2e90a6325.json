@@ -1,0 +1,642 @@
+{
+  "doc_id": "cf78c5d2e90a6325",
+  "threat_actors": [
+    {
+      "name": "Transparent Tribe",
+      "aliases": [
+        "APT36"
+      ],
+      "nation_state": "Pakistan",
+      "motivation": "espionage",
+      "confidence": 0.9,
+      "evidence": "Seqrite Labs APT team has discovered 'Pahalgam Terror Attack' themed documents being used by the Pakistan-linked APT group Transparent Tribe (APT36) to target Indian Government and Defense personnel."
+    },
+    {
+      "name": "Unknown Threat Actor",
+      "aliases": [],
+      "nation_state": "unknown",
+      "motivation": "espionage",
+      "confidence": 0.5,
+      "evidence": "The addition of 'kashmirattack' indicates a thematic connection to the sensitive geopolitical issue, in this case, related to the recent attack in the Kashmir region."
+    },
+    {
+      "name": "APT36",
+      "aliases": [
+        "Transparent Tribe"
+      ],
+      "nation_state": "Pakistan",
+      "motivation": "espionage",
+      "confidence": 0.9,
+      "evidence": "The suspicious domains are part of a phishing and disinformation infrastructure consistent with tactics previously used by APT36 (Transparent Tribe) that has a long history of targeting: Indian military personnel, Government agencies, Defense and research organizations, Activists and journalists focused on Kashmir. | Hence these campaigns are attributed to APT36 with high confidence, to have involved delivering Crimson RAT, hidden behind fake documents or malicious links embedded in spoofed domains."
+    }
+  ],
+  "attack_types": [
+    {
+      "name": "Credential Phishing",
+      "mitre_technique_id": "T1566.001",
+      "mitre_tactic": "Initial Access",
+      "description": "The campaign involves credential phishing using fake domains impersonating Jammu & Kashmir Police and Indian Air Force (IAF).",
+      "confidence": 0.9
+    },
+    {
+      "name": "Malware Deployment",
+      "mitre_technique_id": "T1204.002",
+      "mitre_tactic": "Execution",
+      "description": "Deployment of malicious payloads, including the group’s well-known Crimson RAT, through macro-laced documents.",
+      "confidence": 0.9
+    },
+    {
+      "name": "Credential Harvesting",
+      "mitre_technique_id": "T1539",
+      "mitre_tactic": "Credential Access",
+      "description": "Fake login pages designed to harvest government credentials for @gov.in or @nic.in accounts.",
+      "confidence": 0.9
+    },
+    {
+      "name": "Remote Access Trojan (Crimson RAT)",
+      "mitre_technique_id": "T1219",
+      "mitre_tactic": "Command and Control",
+      "description": "Crimson RAT payload dropped and executed to enable remote access and data exfiltration.",
+      "confidence": 0.9
+    },
+    {
+      "name": "Phishing",
+      "mitre_technique_id": "T1566",
+      "mitre_tactic": "Initial Access",
+      "description": "Phishing campaigns using domains impersonating Indian government and military infrastructure to exploit sensitive topics like Kashmir conflict.",
+      "confidence": 0.9
+    },
+    {
+      "name": "Domain Impersonation",
+      "mitre_technique_id": "T1586.002",
+      "mitre_tactic": "Resource Development",
+      "description": "Creation of deceptive URLs mimicking Indian government or military infrastructure.",
+      "confidence": 0.9
+    },
+    {
+      "name": "OLE Object Embedding",
+      "mitre_technique_id": "T1203",
+      "mitre_tactic": "Execution",
+      "description": "Embedding malicious executables as OLE objects in documents for initial access.",
+      "confidence": 0.8
+    },
+    {
+      "name": "Disinformation Campaign",
+      "mitre_technique_id": null,
+      "mitre_tactic": "Impact",
+      "description": "Using geopolitical themes to influence public perception, spread propaganda, or cause disruptions.",
+      "confidence": 0.8
+    },
+    {
+      "name": "Domain Impersonation",
+      "mitre_technique_id": "T1583.001",
+      "mitre_tactic": "Resource Development",
+      "description": "Creating deceptive URLs that mimic Indian government or military infrastructure.",
+      "confidence": 0.9
+    },
+    {
+      "name": "Phishing for Information: Spearphishing Link",
+      "mitre_technique_id": "T1598.003",
+      "mitre_tactic": "Reconnaissance",
+      "description": "Using spearphishing links to gather information.",
+      "confidence": 0.9
+    },
+    {
+      "name": "User Execution: Malicious Link",
+      "mitre_technique_id": "T1204.001",
+      "mitre_tactic": "Execution",
+      "description": "Executing malicious links via user interaction.",
+      "confidence": 0.9
+    },
+    {
+      "name": "Command and Scripting Interpreter: Visual Basic",
+      "mitre_technique_id": "T1059.005",
+      "mitre_tactic": "Execution",
+      "description": "Using Visual Basic scripts for execution.",
+      "confidence": 0.9
+    },
+    {
+      "name": "Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder",
+      "mitre_technique_id": "T1547.001",
+      "mitre_tactic": "Persistence",
+      "description": "Using registry run keys or startup folder for persistence.",
+      "confidence": 0.9
+    },
+    {
+      "name": "System Owner/User Discovery",
+      "mitre_technique_id": "T1033",
+      "mitre_tactic": "Discovery",
+      "description": "Discovering system owner or user information.",
+      "confidence": 0.9
+    },
+    {
+      "name": "Process Discovery",
+      "mitre_technique_id": "T1057",
+      "mitre_tactic": "Discovery",
+      "description": "Discovering running processes on a system.",
+      "confidence": 0.9
+    },
+    {
+      "name": "System Information Discovery",
+      "mitre_technique_id": "T1082",
+      "mitre_tactic": "Discovery",
+      "description": "Gathering system information.",
+      "confidence": 0.9
+    },
+    {
+      "name": "File and Directory Discovery",
+      "mitre_technique_id": "T1083",
+      "mitre_tactic": "Discovery",
+      "description": "Discovering files and directories on a system.",
+      "confidence": 0.9
+    },
+    {
+      "name": "Data from Local System",
+      "mitre_technique_id": "T1005",
+      "mitre_tactic": "Collection",
+      "description": "Collecting data from the local system.",
+      "confidence": 0.9
+    },
+    {
+      "name": "Screen Capture",
+      "mitre_technique_id": "T1113",
+      "mitre_tactic": "Collection",
+      "description": "Capturing screenshots of the system.",
+      "confidence": 0.9
+    },
+    {
+      "name": "Exfiltration Over C2 Channel",
+      "mitre_technique_id": "T1041",
+      "mitre_tactic": "Exfiltration",
+      "description": "Exfiltrating data over a command and control channel.",
+      "confidence": 0.9
+    }
+  ],
+  "targets": [
+    {
+      "name": "Indian Government",
+      "sector": "government",
+      "country": "India",
+      "domain": null,
+      "criticality": "high",
+      "confidence": 0.9
+    },
+    {
+      "name": "Indian Defense Personnel",
+      "sector": "military",
+      "country": "India",
+      "domain": null,
+      "criticality": "high",
+      "confidence": 0.9
+    },
+    {
+      "name": "Ministry of Defence",
+      "sector": "government",
+      "country": "India",
+      "domain": null,
+      "criticality": "critical",
+      "confidence": 0.9
+    },
+    {
+      "name": "Jammu & Kashmir Police",
+      "sector": "government",
+      "country": "India",
+      "domain": "jkpolice.gov.in",
+      "criticality": "high",
+      "confidence": 0.9
+    },
+    {
+      "name": "Indian Government Employees",
+      "sector": "government",
+      "country": "India",
+      "domain": "@gov.in",
+      "criticality": "high",
+      "confidence": 0.9
+    },
+    {
+      "name": "Indian Government Employees",
+      "sector": "government",
+      "country": "India",
+      "domain": "@nic.in",
+      "criticality": "high",
+      "confidence": 0.9
+    },
+    {
+      "name": "Indian military personnel",
+      "sector": "military",
+      "country": "India",
+      "domain": null,
+      "criticality": "high",
+      "confidence": 0.9
+    },
+    {
+      "name": "Indian government agencies",
+      "sector": "government",
+      "country": "India",
+      "domain": null,
+      "criticality": "high",
+      "confidence": 0.9
+    },
+    {
+      "name": "Defense and research organizations",
+      "sector": "other",
+      "country": "India",
+      "domain": null,
+      "criticality": "high",
+      "confidence": 0.9
+    },
+    {
+      "name": "Activists and journalists focused on Kashmir",
+      "sector": "media",
+      "country": "India",
+      "domain": null,
+      "criticality": "medium",
+      "confidence": 0.8
+    },
+    {
+      "name": "Government agencies",
+      "sector": "government",
+      "country": "India",
+      "domain": null,
+      "criticality": "high",
+      "confidence": 0.9
+    }
+  ],
+  "indicators": [
+    {
+      "type": "domain",
+      "value": "fake domain impersonating Jammu & Kashmir Police",
+      "context": "Used for credential phishing in the campaign.",
+      "confidence": 0.8
+    },
+    {
+      "type": "domain",
+      "value": "fake domain impersonating Indian Air Force (IAF)",
+      "context": "Used for credential phishing in the campaign.",
+      "confidence": 0.8
+    },
+    {
+      "type": "file",
+      "value": "Action Points & Response by Govt Regarding Pahalgam Terror Attack.pdf",
+      "context": "Phishing document used in the campaign.",
+      "confidence": 0.9
+    },
+    {
+      "type": "file",
+      "value": "Report Update Regarding Pahalgam Terror Attack.pdf",
+      "context": "Phishing document used in the campaign.",
+      "confidence": 0.9
+    },
+    {
+      "type": "file",
+      "value": "Report & Update Regarding Pahalgam Terror Attack.pdf",
+      "context": "Phishing document used in the campaign.",
+      "confidence": 0.9
+    },
+    {
+      "type": "url",
+      "value": "hxxps://jkpolice[.]gov[.]in[.]kashmirattack[.]exposed/service/",
+      "context": "Fake login page embedded in phishing documents.",
+      "confidence": 0.9
+    },
+    {
+      "type": "domain",
+      "value": "jkpolice[.]gov[.]in[.]kashmirattack[.]exposed",
+      "context": "Fake domain mimicking the legitimate Jammu & Kashmir Police website.",
+      "confidence": 0.9
+    },
+    {
+      "type": "domain",
+      "value": "kashmirattack.exposed",
+      "context": "Fake domain used in phishing attacks.",
+      "confidence": 0.9
+    },
+    {
+      "type": "ip",
+      "value": "93.127.133.58",
+      "context": "Decoded C2 server IP for Crimson RAT.",
+      "confidence": 0.9
+    },
+    {
+      "type": "file",
+      "value": "Report & Update Regarding Pahalgam Terror Attack.ppam",
+      "context": "Malicious PowerPoint add-on file containing macros.",
+      "confidence": 0.9
+    },
+    {
+      "type": "file",
+      "value": "WEISTT.jpg",
+      "context": "Crimson RAT payload dropped with this name.",
+      "confidence": 0.9
+    },
+    {
+      "type": "domain",
+      "value": "jkpolice.gov.in.kashmirattack.exposed",
+      "context": "Phishing domain used to impersonate Indian police.",
+      "confidence": 0.9
+    },
+    {
+      "type": "domain",
+      "value": "iaf.nic.in.ministryofdefenceindia.org",
+      "context": "Phishing domain used to impersonate Indian Air Force.",
+      "confidence": 0.9
+    },
+    {
+      "type": "domain",
+      "value": "email.gov.in.departmentofdefenceindia.link",
+      "context": "Phishing domain used to impersonate Indian Department of Defence.",
+      "confidence": 0.9
+    },
+    {
+      "type": "url",
+      "value": "hxxps://iaf.nic.in.ministryofdefenceindia.org/publications/d",
+      "context": "Phishing URL targeting Indian Air Force.",
+      "confidence": 0.9
+    },
+    {
+      "type": "url",
+      "value": "hxxps://jkpolice.gov.in.kashmiraxxack.exposed/service/ho",
+      "context": "Phishing URL targeting Indian police.",
+      "confidence": 0.9
+    },
+    {
+      "type": "url",
+      "value": "hxxps://email.gov.in.ministryofdefenceindia.org/service/ho",
+      "context": "Phishing URL targeting Indian Ministry of Defence.",
+      "confidence": 0.9
+    },
+    {
+      "type": "hash",
+      "value": "c4fb60217e3d43eac92074c45228506a",
+      "context": "Phishing document hash",
+      "confidence": 0.9
+    },
+    {
+      "type": "hash",
+      "value": "172fff2634545cf59d59c179d139e0aa",
+      "context": "Phishing document hash",
+      "confidence": 0.9
+    },
+    {
+      "type": "hash",
+      "value": "7b08580a4f6995f645a5bf8addbefa68",
+      "context": "Phishing document hash",
+      "confidence": 0.9
+    },
+    {
+      "type": "hash",
+      "value": "1b71434e049fb8765d528ecabd722072",
+      "context": "Phishing document hash",
+      "confidence": 0.9
+    },
+    {
+      "type": "hash",
+      "value": "c4f591cad9d158e2fbb0ed6425ce3804",
+      "context": "Phishing document hash",
+      "confidence": 0.9
+    },
+    {
+      "type": "hash",
+      "value": "5f03629508f46e822cf08d7864f585d3",
+      "context": "Phishing document hash",
+      "confidence": 0.9
+    },
+    {
+      "type": "hash",
+      "value": "f5cd5f616a482645bbf8f4c51ee38958",
+      "context": "Phishing document hash",
+      "confidence": 0.9
+    },
+    {
+      "type": "hash",
+      "value": "fa2c39adbb0ca7aeab5bc5cd1ffb2f08",
+      "context": "Phishing document hash",
+      "confidence": 0.9
+    },
+    {
+      "type": "hash",
+      "value": "00cd306f7cdcfe187c561dd42ab40f33",
+      "context": "Phishing document hash",
+      "confidence": 0.9
+    },
+    {
+      "type": "hash",
+      "value": "ca27970308b2fdeaa3a8e8e53c86cd3e",
+      "context": "Phishing document hash",
+      "confidence": 0.9
+    },
+    {
+      "type": "hash",
+      "value": "d946e3e94fec670f9e47aca186ecaabe",
+      "context": "PPAM/XLAM file hash",
+      "confidence": 0.9
+    },
+    {
+      "type": "hash",
+      "value": "e18c4172329c32d8394ba0658d5212c2",
+      "context": "PPAM/XLAM file hash",
+      "confidence": 0.9
+    },
+    {
+      "type": "hash",
+      "value": "2fde001f4c17c8613480091fa48b55a0",
+      "context": "PPAM/XLAM file hash",
+      "confidence": 0.9
+    },
+    {
+      "type": "hash",
+      "value": "c1f4c9f969f955dec2465317b526b600",
+      "context": "PPAM/XLAM file hash",
+      "confidence": 0.9
+    },
+    {
+      "type": "hash",
+      "value": "026e8e7acb2f2a156f8afff64fd54066",
+      "context": "Crimson RAT hash",
+      "confidence": 0.9
+    },
+    {
+      "type": "hash",
+      "value": "fb64c22d37c502bde55b19688d40c803",
+      "context": "Crimson RAT hash",
+      "confidence": 0.9
+    },
+    {
+      "type": "hash",
+      "value": "70b8040730c62e4a52a904251fa74029",
+      "context": "Crimson RAT hash",
+      "confidence": 0.9
+    },
+    {
+      "type": "hash",
+      "value": "3efec6ffcbfe79f71f5410eb46f1c19e",
+      "context": "Crimson RAT hash",
+      "confidence": 0.9
+    },
+    {
+      "type": "hash",
+      "value": "b03211f6feccd3a62273368b52f6079d",
+      "context": "Crimson RAT hash",
+      "confidence": 0.9
+    },
+    {
+      "type": "ip",
+      "value": "104.129.27.14",
+      "context": "Used for C2 communication on multiple ports",
+      "confidence": 0.9
+    }
+  ],
+  "impact": [
+    {
+      "metric": "phishing documents created",
+      "value": "1",
+      "unit": "document",
+      "timestamp": "2025-04-24"
+    },
+    {
+      "metric": "RAT payloads compiled",
+      "value": "3",
+      "unit": "payloads",
+      "timestamp": "2025-04-21"
+    },
+    {
+      "metric": "geopolitical and cybersecurity implications",
+      "value": "unknown",
+      "unit": "unknown",
+      "timestamp": null
+    },
+    {
+      "metric": "disruption of sensitive operations",
+      "value": "unknown",
+      "unit": "operations",
+      "timestamp": null
+    },
+    {
+      "metric": "information operations",
+      "value": "unknown",
+      "unit": "documents",
+      "timestamp": null
+    },
+    {
+      "metric": "espionage and data breaches",
+      "value": "unknown",
+      "unit": "data",
+      "timestamp": null
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2025-03-04",
+      "event": "Joint Venture Meeting at IHQ MoD referenced in phishing document.",
+      "confidence": 0.8
+    },
+    {
+      "date": "2025-04-07",
+      "event": "Technical review meeting notice referenced in phishing document.",
+      "confidence": 0.8
+    },
+    {
+      "date": "2025-04-21",
+      "event": "Compilation timestamp of Crimson RAT payloads.",
+      "confidence": 0.9
+    },
+    {
+      "date": "2025-04-22",
+      "event": "Pahalgam Terror Attack occurred.",
+      "confidence": 0.9
+    },
+    {
+      "date": "2025-04-24",
+      "event": "Phishing PDF created with the author listed as 'Kalu Badshah'.",
+      "confidence": 0.9
+    },
+    {
+      "date": "2025-04-24",
+      "event": "Threat alert issued by Ministry of Defence regarding phishing attacks related to Pahalgam Terror Attack.",
+      "confidence": 0.9
+    }
+  ],
+  "relationships": [
+    {
+      "source_type": "ThreatActor",
+      "source_name": "APT36",
+      "relationship": "USED_TECHNIQUE",
+      "target_type": "AttackType",
+      "target_name": "Spear Phishing",
+      "confidence": 0.9,
+      "evidence_text": "They often exploit sensitive topics like Kashmir conflict, border skirmishes, and military movements to create lures for spear-phishing campaigns."
+    },
+    {
+      "source_type": "ThreatActor",
+      "source_name": "APT36",
+      "relationship": "USED_TECHNIQUE",
+      "target_type": "AttackType",
+      "target_name": "Disinformation Campaign",
+      "confidence": 0.8,
+      "evidence_text": "The combination of a geopolitical theme and cybersecurity tactics suggests that this document is part of a broader disinformation campaign."
+    },
+    {
+      "source_type": "ThreatActor",
+      "source_name": "APT36",
+      "relationship": "USED_TECHNIQUE",
+      "target_type": "AttackType",
+      "target_name": "Malware Delivery via PDFs",
+      "confidence": 0.9,
+      "evidence_text": "Using PDF files as a delivery mechanism for malicious links is a proven technique aiming to influence public perception, spread propaganda, or cause disruptions."
+    },
+    {
+      "source_type": "ThreatActor",
+      "source_name": "APT36",
+      "relationship": "USED_TECHNIQUE",
+      "target_type": "AttackType",
+      "target_name": "Domain Impersonation",
+      "confidence": 0.9,
+      "evidence_text": "Domain impersonation to create deceptive URLs that mimic Indian government, or military infrastructure has been seen consistently since last year."
+    },
+    {
+      "source_type": "ThreatActor",
+      "source_name": "APT36",
+      "relationship": "DEPLOYED",
+      "target_type": "Malware",
+      "target_name": "Crimson RAT",
+      "confidence": 0.9,
+      "evidence_text": "Hence these campaigns are attributed to APT36 with high confidence, to have involved delivering Crimson RAT, hidden behind fake documents or malicious links embedded in spoofed domains."
+    },
+    {
+      "source_type": "ThreatActor",
+      "source_name": "APT36",
+      "relationship": "TARGETED",
+      "target_type": "Target",
+      "target_name": "Indian military personnel",
+      "confidence": 0.9,
+      "evidence_text": "APT36 (Transparent Tribe) that has a long history of targeting: Indian military personnel."
+    },
+    {
+      "source_type": "ThreatActor",
+      "source_name": "APT36",
+      "relationship": "TARGETED",
+      "target_type": "Target",
+      "target_name": "Government agencies",
+      "confidence": 0.9,
+      "evidence_text": "APT36 (Transparent Tribe) that has a long history of targeting: Government agencies."
+    },
+    {
+      "source_type": "ThreatActor",
+      "source_name": "APT36",
+      "relationship": "TARGETED",
+      "target_type": "Target",
+      "target_name": "Defense and research organizations",
+      "confidence": 0.9,
+      "evidence_text": "APT36 (Transparent Tribe) that has a long history of targeting: Defense and research organizations."
+    },
+    {
+      "source_type": "ThreatActor",
+      "source_name": "APT36",
+      "relationship": "TARGETED",
+      "target_type": "Target",
+      "target_name": "Activists and journalists focused on Kashmir",
+      "confidence": 0.8,
+      "evidence_text": "APT36 (Transparent Tribe) that has a long history of targeting: Activists and journalists focused on Kashmir."
+    }
+  ]
+}

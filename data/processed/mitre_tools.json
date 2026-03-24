@@ -1,0 +1,822 @@
+[
+  {
+    "mitre_id": "S0039",
+    "name": "Net",
+    "aliases": [
+      "Net",
+      "net.exe"
+    ],
+    "description": "The [Net](https://attack.mitre.org/software/S0039) utility is a component of the Windows operating system. It is used in command-line operations for control of users, groups, services, and network connections. (Citation: Microsoft Net Utility)\n\n[Net](https://attack.mitre.org/software/S0039) has a great deal of functionality, (Citation: Savill 1999) much of which is useful for an adversary, such as gathering system and network information for Discovery, moving laterally through [SMB/Windows Admin Shares](https://attack.mitre.org/techniques/T1021/002) using <code>net use</code> commands, and interacting with services. The net1.exe utility is executed for certain functionality when net.exe is run and can be used directly in commands such as <code>net1 user</code>.",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0592",
+    "name": "RemoteUtilities",
+    "aliases": [
+      "RemoteUtilities"
+    ],
+    "description": "[RemoteUtilities](https://attack.mitre.org/software/S0592) is a legitimate remote administration tool that has been used by [MuddyWater](https://attack.mitre.org/groups/G0069) since at least 2021 for execution on target machines.(Citation: Trend Micro Muddy Water March 2021)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S1155",
+    "name": "Covenant",
+    "aliases": [
+      "Covenant"
+    ],
+    "description": "[Covenant](https://attack.mitre.org/software/S1155) is a multi-platform command and control framework written in .NET. While designed for penetration testing and security research, the tool has also been used by threat actors such as [HAFNIUM](https://attack.mitre.org/groups/G0125) during operations. [Covenant](https://attack.mitre.org/software/S1155) functions through a central listener managing multiple deployed \"Grunts\" that communicate back to the controller.(Citation: Github Covenant)(Citation: Microsoft HAFNIUM March 2020)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S1131",
+    "name": "NPPSPY",
+    "aliases": [
+      "NPPSPY"
+    ],
+    "description": "NPPSPY is an implementation of a theoretical mechanism first presented in 2004 for capturing credentials submitted to a Windows system via a rogue Network Provider API item. NPPSPY captures credentials following submission and writes them to a file on the victim system for follow-on exfiltration.(Citation: Huntress NPPSPY 2022)(Citation: Polak NPPSPY 2004)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0521",
+    "name": "BloodHound",
+    "aliases": [
+      "BloodHound"
+    ],
+    "description": "[BloodHound](https://attack.mitre.org/software/S0521) is an Active Directory (AD) reconnaissance tool that can reveal hidden relationships and identify attack paths within an AD environment.(Citation: GitHub Bloodhound)(Citation: CrowdStrike BloodHound April 2018)(Citation: FoxIT Wocao December 2019)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0160",
+    "name": "certutil",
+    "aliases": [
+      "certutil",
+      "certutil.exe"
+    ],
+    "description": "[certutil](https://attack.mitre.org/software/S0160) is a command-line utility that can be used to obtain certificate authority information and configure Certificate Services. (Citation: TechNet Certutil)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0110",
+    "name": "at",
+    "aliases": [
+      "at",
+      "at.exe"
+    ],
+    "description": "[at](https://attack.mitre.org/software/S0110) is used to schedule tasks on a system to run at a specified date or time.(Citation: TechNet At)(Citation: Linux at)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0116",
+    "name": "UACMe",
+    "aliases": [],
+    "description": "[UACMe](https://attack.mitre.org/software/S0116) is an open source assessment tool that contains many methods for bypassing Windows User Account Control on multiple versions of the operating system. (Citation: Github UACMe)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0445",
+    "name": "ShimRatReporter",
+    "aliases": [
+      "ShimRatReporter"
+    ],
+    "description": "[ShimRatReporter](https://attack.mitre.org/software/S0445) is a tool used by suspected Chinese adversary [Mofang](https://attack.mitre.org/groups/G0103) to automatically conduct initial discovery. The details from this discovery are used to customize follow-on payloads (such as [ShimRat](https://attack.mitre.org/software/S0444)) as well as set up faux infrastructure which mimics the adversary's targets. [ShimRatReporter](https://attack.mitre.org/software/S0445) has been used in campaigns targeting multiple countries and sectors including government, military, critical infrastructure, automobile, and weapons development.(Citation: FOX-IT May 2016 Mofang)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0633",
+    "name": "Sliver",
+    "aliases": [
+      "Sliver"
+    ],
+    "description": "[Sliver](https://attack.mitre.org/software/S0633) is an open source, cross-platform, red team command and control (C2) framework written in Golang. [Sliver](https://attack.mitre.org/software/S0633) includes its own package manager, \"armory,\" for staging and downloading additional tools and payloads to the primary C2 framework.(Citation: Bishop Fox Sliver Framework August 2019)(Citation: Cybereason Sliver Undated)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0692",
+    "name": "SILENTTRINITY",
+    "aliases": [
+      "SILENTTRINITY"
+    ],
+    "description": "[SILENTTRINITY](https://attack.mitre.org/software/S0692) is an open source remote administration and post-exploitation framework primarily written in Python that includes stagers written in Powershell, C, and Boo. [SILENTTRINITY](https://attack.mitre.org/software/S0692) was used in a 2019 campaign against Croatian government agencies by unidentified cyber actors.(Citation: GitHub SILENTTRINITY March 2022)(Citation: Security Affairs SILENTTRINITY July 2019)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0194",
+    "name": "PowerSploit",
+    "aliases": [
+      "PowerSploit"
+    ],
+    "description": "[PowerSploit](https://attack.mitre.org/software/S0194) is an open source, offensive security framework comprised of [PowerShell](https://attack.mitre.org/techniques/T1059/001) modules and scripts that perform a wide range of tasks related to penetration testing such as code execution, persistence, bypassing anti-virus, recon, and exfiltration. (Citation: GitHub PowerSploit May 2012) (Citation: PowerShellMagazine PowerSploit July 2014) (Citation: PowerSploit Documentation)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S1091",
+    "name": "Pacu",
+    "aliases": [
+      "Pacu"
+    ],
+    "description": "Pacu is an open-source AWS exploitation framework. The tool is written in Python and publicly available on GitHub.(Citation: GitHub Pacu)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0005",
+    "name": "Windows Credential Editor",
+    "aliases": [
+      "Windows Credential Editor",
+      "WCE"
+    ],
+    "description": "[Windows Credential Editor](https://attack.mitre.org/software/S0005) is a password dumping tool. (Citation: Amplia WCE)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0357",
+    "name": "Impacket",
+    "aliases": [
+      "Impacket"
+    ],
+    "description": "[Impacket](https://attack.mitre.org/software/S0357) is an open source collection of modules written in Python for programmatically constructing and manipulating network protocols. [Impacket](https://attack.mitre.org/software/S0357) contains several tools for remote service execution, Kerberos manipulation, Windows credential dumping, packet sniffing, and relay attacks.(Citation: Impacket Tools)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0100",
+    "name": "ipconfig",
+    "aliases": [
+      "ipconfig"
+    ],
+    "description": "[ipconfig](https://attack.mitre.org/software/S0100) is a Windows utility that can be used to find information about a system's TCP/IP, DNS, DHCP, and adapter configuration. (Citation: TechNet Ipconfig)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0677",
+    "name": "AADInternals",
+    "aliases": [
+      "AADInternals"
+    ],
+    "description": "[AADInternals](https://attack.mitre.org/software/S0677) is a PowerShell-based framework for administering, enumerating, and exploiting Azure Active Directory. The tool is publicly available on GitHub.(Citation: AADInternals Github)(Citation: AADInternals Documentation)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0057",
+    "name": "Tasklist",
+    "aliases": [
+      "Tasklist"
+    ],
+    "description": "The [Tasklist](https://attack.mitre.org/software/S0057) utility displays a list of applications and services with their Process IDs (PID) for all tasks running on either a local or a remote computer. It is packaged with Windows operating systems and can be executed from the command-line interface. (Citation: Microsoft Tasklist)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0508",
+    "name": "ngrok",
+    "aliases": [
+      "ngrok"
+    ],
+    "description": "[ngrok](https://attack.mitre.org/software/S0508) is a legitimate reverse proxy tool that can create a secure tunnel to servers located behind firewalls or on local machines that do not have a public IP. [ngrok](https://attack.mitre.org/software/S0508) has been leveraged by threat actors in several campaigns including use for lateral movement and data exfiltration.(Citation: Zdnet Ngrok September 2018)(Citation: FireEye Maze May 2020)(Citation: Cyware Ngrok May 2019)(Citation: MalwareBytes LazyScripter Feb 2021)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0121",
+    "name": "Lslsass",
+    "aliases": [
+      "Lslsass"
+    ],
+    "description": "[Lslsass](https://attack.mitre.org/software/S0121) is a publicly-available tool that can dump active logon session password hashes from the lsass process. (Citation: Mandiant APT1)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0099",
+    "name": "Arp",
+    "aliases": [
+      "Arp",
+      "arp.exe"
+    ],
+    "description": "[Arp](https://attack.mitre.org/software/S0099) displays and modifies information about a system's Address Resolution Protocol (ARP) cache. (Citation: TechNet Arp)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0227",
+    "name": "spwebmember",
+    "aliases": [
+      "spwebmember"
+    ],
+    "description": "[spwebmember](https://attack.mitre.org/software/S0227) is a Microsoft SharePoint enumeration and data dumping tool written in .NET. (Citation: NCC Group APT15 Alive and Strong)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0363",
+    "name": "Empire",
+    "aliases": [
+      "Empire",
+      "EmPyre",
+      "PowerShell Empire"
+    ],
+    "description": "[Empire](https://attack.mitre.org/software/S0363) is an open-source, cross-platform remote administration and post-exploitation framework that is publicly available on GitHub. While the tool itself is primarily written in Python, the post-exploitation agents are written in pure [PowerShell](https://attack.mitre.org/techniques/T1059/001) for Windows and Python for Linux/macOS. [Empire](https://attack.mitre.org/software/S0363) was one of five tools singled out by a joint report on public hacking tools being widely used by adversaries.(Citation: NCSC Joint Report Public Tools)(Citation: Github PowerShell Empire)(Citation: GitHub ATTACK Empire)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0101",
+    "name": "ifconfig",
+    "aliases": [],
+    "description": "[ifconfig](https://attack.mitre.org/software/S0101) is a Unix-based utility used to gather information about and interact with the TCP/IP settings on a system. (Citation: Wikipedia Ifconfig)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S1144",
+    "name": "FRP",
+    "aliases": [
+      "FRP"
+    ],
+    "description": "[FRP](https://attack.mitre.org/software/S1144), which stands for Fast Reverse Proxy, is an openly available tool that is capable of exposing a server located behind a firewall or Network Address Translation (NAT) to the Internet. [FRP](https://attack.mitre.org/software/S1144) can support multiple protocols including TCP, UDP, and HTTP(S) and has been abused by threat actors to proxy command and control communications.(Citation: FRP GitHub)(Citation: Joint Cybersecurity Advisory Volt Typhoon June 2023)(Citation: RedCanary Mockingbird May 2020)(Citation: DFIR Phosphorus November 2021)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0105",
+    "name": "dsquery",
+    "aliases": [
+      "dsquery",
+      "dsquery.exe"
+    ],
+    "description": "[dsquery](https://attack.mitre.org/software/S0105) is a command-line utility that can be used to query Active Directory for information from a system within a domain. (Citation: TechNet Dsquery) It is typically installed only on Windows Server versions but can be installed on non-server variants through the Microsoft-provided Remote Server Administration Tools bundle.",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S1050",
+    "name": "PcShare",
+    "aliases": [
+      "PcShare"
+    ],
+    "description": "[PcShare](https://attack.mitre.org/software/S1050) is an open source remote access tool that has been modified and used by Chinese threat actors, most notably during the FunnyDream campaign since late 2018.(Citation: Bitdefender FunnyDream Campaign November 2020)(Citation: GitHub PcShare 2014)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0364",
+    "name": "RawDisk",
+    "aliases": [
+      "RawDisk"
+    ],
+    "description": "[RawDisk](https://attack.mitre.org/software/S0364) is a legitimate commercial driver from the EldoS Corporation that is used for interacting with files, disks, and partitions. The driver allows for direct modification of data on a local computer's hard drive. In some cases, the tool can enact these raw disk modifications from user-mode processes, circumventing Windows operating system security features.(Citation: EldoS RawDisk ITpro)(Citation: Novetta Blockbuster Destructive Malware)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0104",
+    "name": "netstat",
+    "aliases": [
+      "netstat"
+    ],
+    "description": "[netstat](https://attack.mitre.org/software/S0104) is an operating system utility that displays active TCP connections, listening ports, and network statistics. (Citation: TechNet Netstat)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0378",
+    "name": "PoshC2",
+    "aliases": [
+      "PoshC2"
+    ],
+    "description": "[PoshC2](https://attack.mitre.org/software/S0378) is an open source remote administration and post-exploitation framework that is publicly available on GitHub. The server-side components of the tool are primarily written in Python, while the implants are written in [PowerShell](https://attack.mitre.org/techniques/T1059/001). Although [PoshC2](https://attack.mitre.org/software/S0378) is primarily focused on Windows implantation, it does contain a basic Python dropper for Linux/macOS.(Citation: GitHub PoshC2)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0120",
+    "name": "Fgdump",
+    "aliases": [
+      "Fgdump"
+    ],
+    "description": "[Fgdump](https://attack.mitre.org/software/S0120) is a Windows password hash dumper. (Citation: Mandiant APT1)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0123",
+    "name": "xCmd",
+    "aliases": [],
+    "description": "[xCmd](https://attack.mitre.org/software/S0123) is an open source tool that is similar to [PsExec](https://attack.mitre.org/software/S0029) and allows the user to execute applications on remote systems. (Citation: xCmd)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0527",
+    "name": "CSPY Downloader",
+    "aliases": [
+      "CSPY Downloader"
+    ],
+    "description": "[CSPY Downloader](https://attack.mitre.org/software/S0527) is a tool designed to evade analysis and download additional payloads used by [Kimsuky](https://attack.mitre.org/groups/G0094).(Citation: Cybereason Kimsuky November 2020)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S1040",
+    "name": "Rclone",
+    "aliases": [
+      "Rclone"
+    ],
+    "description": "[Rclone](https://attack.mitre.org/software/S1040) is a command line program for syncing files with cloud storage services such as Dropbox, Google Drive, Amazon S3, and MEGA. [Rclone](https://attack.mitre.org/software/S1040) has been used in a number of ransomware campaigns, including those associated with the [Conti](https://attack.mitre.org/software/S0575) and DarkSide Ransomware-as-a-Service operations.(Citation: Rclone)(Citation: Rclone Wars)(Citation: Detecting Rclone)(Citation: DarkSide Ransomware Gang)(Citation: DFIR Conti Bazar Nov 2021)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0179",
+    "name": "MimiPenguin",
+    "aliases": [
+      "MimiPenguin"
+    ],
+    "description": "[MimiPenguin](https://attack.mitre.org/software/S0179) is a credential dumper, similar to [Mimikatz](https://attack.mitre.org/software/S0002), designed specifically for Linux platforms. (Citation: MimiPenguin GitHub May 2017)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0108",
+    "name": "netsh",
+    "aliases": [
+      "netsh",
+      "netsh.exe"
+    ],
+    "description": "[netsh](https://attack.mitre.org/software/S0108) is a scripting utility used to interact with networking components on local or remote systems. (Citation: TechNet Netsh)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0465",
+    "name": "CARROTBALL",
+    "aliases": [
+      "CARROTBALL"
+    ],
+    "description": "[CARROTBALL](https://attack.mitre.org/software/S0465) is an FTP downloader utility that has been in use since at least 2019. [CARROTBALL](https://attack.mitre.org/software/S0465) has been used as a downloader to install [SYSCON](https://attack.mitre.org/software/S0464).(Citation: Unit 42 CARROTBAT January 2020)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0190",
+    "name": "BITSAdmin",
+    "aliases": [
+      "BITSAdmin"
+    ],
+    "description": "[BITSAdmin](https://attack.mitre.org/software/S0190) is a command line tool used to create and manage [BITS Jobs](https://attack.mitre.org/techniques/T1197). (Citation: Microsoft BITSAdmin)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0175",
+    "name": "meek",
+    "aliases": [
+      "meek"
+    ],
+    "description": "[meek](https://attack.mitre.org/software/S0175) is an open-source Tor plugin that tunnels Tor traffic through HTTPS connections.",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S1087",
+    "name": "AsyncRAT",
+    "aliases": [
+      "AsyncRAT"
+    ],
+    "description": "[AsyncRAT](https://attack.mitre.org/software/S1087) is an open-source remote access tool originally available through the NYANxCAT Github repository that has been used in malicious campaigns.(Citation: Morphisec Snip3 May 2021)(Citation: Cisco Operation Layover September 2021)(Citation: Telefonica Snip3 December 2021)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0684",
+    "name": "ROADTools",
+    "aliases": [
+      "ROADTools"
+    ],
+    "description": "[ROADTools](https://attack.mitre.org/software/S0684) is a framework for enumerating Azure Active Directory environments. The tool is written in Python and publicly available on GitHub.(Citation: ROADtools Github)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S1063",
+    "name": "Brute Ratel C4",
+    "aliases": [
+      "Brute Ratel C4",
+      "BRc4"
+    ],
+    "description": "[Brute Ratel C4](https://attack.mitre.org/software/S1063) is a commercial red-teaming and adversarial attack simulation tool that first appeared in December 2020. [Brute Ratel C4](https://attack.mitre.org/software/S1063) was specifically designed to avoid detection by endpoint detection and response (EDR) and antivirus (AV) capabilities, and deploys agents called badgers to enable arbitrary command execution for lateral movement, privilege escalation, and persistence. In September 2022, a cracked version of [Brute Ratel C4](https://attack.mitre.org/software/S1063) was leaked in the cybercriminal underground, leading to its use by threat actors.(Citation: Dark Vortex Brute Ratel C4)(Citation: Palo Alto Brute Ratel July 2022)(Citation: MDSec Brute Ratel August 2022)(Citation: SANS Brute Ratel October 2022)(Citation: Trend Micro Black Basta October 2022)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0683",
+    "name": "Peirates",
+    "aliases": [
+      "Peirates"
+    ],
+    "description": "[Peirates](https://attack.mitre.org/software/S0683) is a post-exploitation Kubernetes exploitation framework with a focus on gathering service account tokens for lateral movement and privilege escalation. The tool is written in GoLang and publicly available on GitHub.(Citation: Peirates GitHub)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0332",
+    "name": "Remcos",
+    "aliases": [
+      "Remcos"
+    ],
+    "description": "[Remcos](https://attack.mitre.org/software/S0332) is a closed-source tool that is marketed as a remote control and surveillance software by a company called Breaking Security. [Remcos](https://attack.mitre.org/software/S0332) has been observed being used in malware campaigns.(Citation: Riskiq Remcos Jan 2018)(Citation: Talos Remcos Aug 2018)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0096",
+    "name": "Systeminfo",
+    "aliases": [
+      "Systeminfo"
+    ],
+    "description": "[Systeminfo](https://attack.mitre.org/software/S0096) is a Windows utility that can be used to gather detailed information about a computer. (Citation: TechNet Systeminfo)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0594",
+    "name": "Out1",
+    "aliases": [
+      "Out1"
+    ],
+    "description": "[Out1](https://attack.mitre.org/software/S0594) is a remote access tool written in python and used by [MuddyWater](https://attack.mitre.org/groups/G0069) since at least 2021.(Citation: Trend Micro Muddy Water March 2021)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0591",
+    "name": "ConnectWise",
+    "aliases": [
+      "ConnectWise",
+      "ScreenConnect"
+    ],
+    "description": "[ConnectWise](https://attack.mitre.org/software/S0591) is a legitimate remote administration tool that has been used since at least 2016 by threat actors including [MuddyWater](https://attack.mitre.org/groups/G0069) and [GOLD SOUTHFIELD](https://attack.mitre.org/groups/G0115) to connect to and conduct lateral movement in target environments.(Citation: Anomali Static Kitten February 2021)(Citation: Trend Micro Muddy Water March 2021)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S1176",
+    "name": "attrib",
+    "aliases": [
+      "attrib",
+      "attrib.exe"
+    ],
+    "description": "[attrib](https://attack.mitre.org/software/S1176) is a Windows utility used to display, set or remove attributes assigned to files or directories.(Citation: Microsoft attrib 2023) ",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0434",
+    "name": "Imminent Monitor",
+    "aliases": [
+      "Imminent Monitor"
+    ],
+    "description": "[Imminent Monitor](https://attack.mitre.org/software/S0434) was a commodity remote access tool (RAT) offered for sale from 2012 until 2019, when an operation was conducted to take down the Imminent Monitor infrastructure. Various cracked versions and variations of this RAT are still in circulation.(Citation: Imminent Unit42 Dec2019)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0358",
+    "name": "Ruler",
+    "aliases": [
+      "Ruler"
+    ],
+    "description": "[Ruler](https://attack.mitre.org/software/S0358) is a tool to abuse Microsoft Exchange services. It is publicly available on GitHub and the tool is executed via the command line. The creators of [Ruler](https://attack.mitre.org/software/S0358) have also released a defensive tool, NotRuler, to detect its usage.(Citation: SensePost Ruler GitHub)(Citation: SensePost NotRuler)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0193",
+    "name": "Forfiles",
+    "aliases": [],
+    "description": "[Forfiles](https://attack.mitre.org/software/S0193) is a Windows utility commonly used in batch jobs to execute commands on one or more selected files or directories (ex: list all directories in a drive, read the first line of all files created yesterday, etc.). Forfiles can be executed from either the command line, Run window, or batch files/scripts. (Citation: Microsoft Forfiles Aug 2016)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0191",
+    "name": "Winexe",
+    "aliases": [
+      "Winexe"
+    ],
+    "description": "[Winexe](https://attack.mitre.org/software/S0191) is a lightweight, open source tool similar to [PsExec](https://attack.mitre.org/software/S0029) designed to allow system administrators to execute commands on remote servers. (Citation: Winexe Github Sept 2013) [Winexe](https://attack.mitre.org/software/S0191) is unique in that it is a GNU/Linux based client. (Citation: Überwachung APT28 Forfiles June 2015)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0500",
+    "name": "MCMD",
+    "aliases": [
+      "MCMD"
+    ],
+    "description": "[MCMD](https://attack.mitre.org/software/S0500) is a remote access tool that provides remote command shell capability used by [Dragonfly 2.0](https://attack.mitre.org/groups/G0074).(Citation: Secureworks MCMD July 2019)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0359",
+    "name": "Nltest",
+    "aliases": [
+      "Nltest"
+    ],
+    "description": "[Nltest](https://attack.mitre.org/software/S0359) is a Windows command-line utility used to list domain controllers and enumerate domain trusts.(Citation: Nltest Manual)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0413",
+    "name": "MailSniper",
+    "aliases": [
+      "MailSniper"
+    ],
+    "description": "MailSniper is a penetration testing tool for searching through email in a Microsoft Exchange environment for specific terms (passwords, insider intel, network architecture information, etc.). It can be used by a non-administrative user to search their own email, or by an Exchange administrator to search the mailboxes of every user in a domain.(Citation: GitHub MailSniper)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0225",
+    "name": "sqlmap",
+    "aliases": [],
+    "description": "[sqlmap](https://attack.mitre.org/software/S0225) is an open source penetration testing tool that can be used to automate the process of detecting and exploiting SQL injection flaws. (Citation: sqlmap Introduction)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0006",
+    "name": "pwdump",
+    "aliases": [
+      "pwdump"
+    ],
+    "description": "[pwdump](https://attack.mitre.org/software/S0006) is a credential dumper. (Citation: Wikipedia pwdump)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0174",
+    "name": "Responder",
+    "aliases": [
+      "Responder"
+    ],
+    "description": "Responder is an open source tool used for LLMNR, NBT-NS and MDNS poisoning, with built-in HTTP/SMB/MSSQL/FTP/LDAP rogue authentication server supporting NTLMv1/NTLMv2/LMv2, Extended Security NTLMSSP and Basic HTTP authentication. (Citation: GitHub Responder)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0122",
+    "name": "Pass-The-Hash Toolkit",
+    "aliases": [],
+    "description": "[Pass-The-Hash Toolkit](https://attack.mitre.org/software/S0122) is a toolkit that allows an adversary to \"pass\" a password hash (without knowing the original password) to log in to systems. (Citation: Mandiant APT1)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0695",
+    "name": "Donut",
+    "aliases": [
+      "Donut"
+    ],
+    "description": "[Donut](https://attack.mitre.org/software/S0695) is an open source framework used to generate position-independent shellcode.(Citation: Donut Github)(Citation: Introducing Donut) [Donut](https://attack.mitre.org/software/S0695) generated code has been used by multiple threat actors to inject and load malicious payloads into memory.(Citation: NCC Group WastedLocker June 2020)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0002",
+    "name": "Mimikatz",
+    "aliases": [
+      "Mimikatz"
+    ],
+    "description": "[Mimikatz](https://attack.mitre.org/software/S0002) is a credential dumper capable of obtaining plaintext Windows account logins and passwords, along with many other features that make it useful for testing the security of networks. (Citation: Deply Mimikatz) (Citation: Adsecurity Mimikatz Guide)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0008",
+    "name": "gsecdump",
+    "aliases": [
+      "gsecdump"
+    ],
+    "description": "[gsecdump](https://attack.mitre.org/software/S0008) is a publicly-available credential dumper used to obtain password hashes and LSA secrets from Windows operating systems. (Citation: TrueSec Gsecdump)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0581",
+    "name": "IronNetInjector",
+    "aliases": [
+      "IronNetInjector"
+    ],
+    "description": "[IronNetInjector](https://attack.mitre.org/software/S0581) is a [Turla](https://attack.mitre.org/groups/G0010) toolchain that utilizes scripts from the open-source IronPython implementation of Python with a .NET injector to drop one or more payloads including [ComRAT](https://attack.mitre.org/software/S0126).(Citation: Unit 42 IronNetInjector February 2021 )",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0102",
+    "name": "nbtstat",
+    "aliases": [],
+    "description": "[nbtstat](https://attack.mitre.org/software/S0102) is a utility used to troubleshoot NetBIOS name resolution. (Citation: TechNet Nbtstat)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0231",
+    "name": "Invoke-PSImage",
+    "aliases": [
+      "Invoke-PSImage"
+    ],
+    "description": "[Invoke-PSImage](https://attack.mitre.org/software/S0231) takes a PowerShell script and embeds the bytes of the script into the pixels of a PNG image. It generates a one liner for executing either from a file of from the web. Example of usage is embedding the PowerShell code from the Invoke-Mimikatz module and embed it into an image file. By calling the image file from a macro for example, the macro will download the picture and execute the PowerShell code, which in this case will dump the passwords. (Citation: GitHub Invoke-PSImage)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0590",
+    "name": "NBTscan",
+    "aliases": [
+      "NBTscan"
+    ],
+    "description": "[NBTscan](https://attack.mitre.org/software/S0590) is an open source tool that has been used by state groups to conduct internal reconnaissance within a compromised network.(Citation: Debian nbtscan Nov 2019)(Citation: SecTools nbtscan June 2003)(Citation: Symantec Waterbug Jun 2019)(Citation: FireEye APT39 Jan 2019)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0349",
+    "name": "LaZagne",
+    "aliases": [
+      "LaZagne"
+    ],
+    "description": "[LaZagne](https://attack.mitre.org/software/S0349) is a post-exploitation, open-source tool used to recover stored passwords on a system. It has modules for Windows, Linux, and OSX, but is mainly focused on Windows systems. [LaZagne](https://attack.mitre.org/software/S0349) is publicly available on GitHub.(Citation: GitHub LaZagne Dec 2018)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0097",
+    "name": "Ping",
+    "aliases": [
+      "Ping"
+    ],
+    "description": "[Ping](https://attack.mitre.org/software/S0097) is an operating system utility commonly used to troubleshoot and verify network connections. (Citation: TechNet Ping)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0106",
+    "name": "cmd",
+    "aliases": [
+      "cmd",
+      "cmd.exe"
+    ],
+    "description": "[cmd](https://attack.mitre.org/software/S0106) is the Windows command-line interpreter that can be used to interact with systems and execute other processes and utilities. (Citation: TechNet Cmd)\n\nCmd.exe contains native functionality to perform many operations to interact with the system, including listing files in a directory (e.g., <code>dir</code> (Citation: TechNet Dir)), deleting files (e.g., <code>del</code> (Citation: TechNet Del)), and copying files (e.g., <code>copy</code> (Citation: TechNet Copy)).",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0103",
+    "name": "route",
+    "aliases": [],
+    "description": "[route](https://attack.mitre.org/software/S0103) can be used to find or change information within the local system IP routing table. (Citation: TechNet Route)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0404",
+    "name": "esentutl",
+    "aliases": [
+      "esentutl",
+      "esentutl.exe"
+    ],
+    "description": "[esentutl](https://attack.mitre.org/software/S0404) is a command-line tool that provides database utilities for the Windows Extensible Storage Engine.(Citation: Microsoft Esentutl)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0488",
+    "name": "CrackMapExec",
+    "aliases": [
+      "CrackMapExec"
+    ],
+    "description": "[CrackMapExec](https://attack.mitre.org/software/S0488), or CME, is a post-exploitation tool developed in Python and designed for penetration testing against networks. [CrackMapExec](https://attack.mitre.org/software/S0488) collects Active Directory information to conduct lateral movement through targeted networks.(Citation: CME Github September 2018)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0250",
+    "name": "Koadic",
+    "aliases": [
+      "Koadic"
+    ],
+    "description": "[Koadic](https://attack.mitre.org/software/S0250) is a Windows post-exploitation framework and penetration testing tool that is publicly available on GitHub. [Koadic](https://attack.mitre.org/software/S0250) has several options for staging payloads and creating implants, and performs most of its operations using Windows Script Host.(Citation: Github Koadic)(Citation: Palo Alto Sofacy 06-2018)(Citation: MalwareBytes LazyScripter Feb 2021)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0111",
+    "name": "schtasks",
+    "aliases": [
+      "schtasks",
+      "schtasks.exe"
+    ],
+    "description": "[schtasks](https://attack.mitre.org/software/S0111) is used to schedule execution of programs or scripts on a Windows system to run at a specific date and time. (Citation: TechNet Schtasks)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0119",
+    "name": "Cachedump",
+    "aliases": [
+      "Cachedump"
+    ],
+    "description": "[Cachedump](https://attack.mitre.org/software/S0119) is a publicly-available tool that program extracts cached password hashes from a system’s registry. (Citation: Mandiant APT1)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0361",
+    "name": "Expand",
+    "aliases": [
+      "Expand"
+    ],
+    "description": "[Expand](https://attack.mitre.org/software/S0361) is a Windows utility used to expand one or more compressed CAB files.(Citation: Microsoft Expand Utility) It has been used by [BBSRAT](https://attack.mitre.org/software/S0127) to decompress a CAB file into executable content.(Citation: Palo Alto Networks BBSRAT)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0192",
+    "name": "Pupy",
+    "aliases": [
+      "Pupy"
+    ],
+    "description": "[Pupy](https://attack.mitre.org/software/S0192) is an open source, cross-platform (Windows, Linux, OSX, Android) remote administration and post-exploitation tool. (Citation: GitHub Pupy) It is written in Python and can be generated as a payload in several different ways (Windows exe, Python file, PowerShell oneliner/file, Linux elf, APK, Rubber Ducky, etc.). (Citation: GitHub Pupy) [Pupy](https://attack.mitre.org/software/S0192) is publicly available on GitHub. (Citation: GitHub Pupy)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0075",
+    "name": "Reg",
+    "aliases": [
+      "Reg",
+      "reg.exe"
+    ],
+    "description": "[Reg](https://attack.mitre.org/software/S0075) is a Windows utility used to interact with the Windows Registry. It can be used at the command-line interface to query, add, modify, and remove information. (Citation: Microsoft Reg)\n\nUtilities such as [Reg](https://attack.mitre.org/software/S0075) are known to be used by persistent threats. (Citation: Windows Commands JPCERT)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0095",
+    "name": "ftp",
+    "aliases": [
+      "ftp",
+      "ftp.exe"
+    ],
+    "description": "[ftp](https://attack.mitre.org/software/S0095) is a utility commonly available with operating systems to transfer information over the File Transfer Protocol (FTP). Adversaries can use it to transfer other tools onto a system or to exfiltrate data.(Citation: Microsoft FTP)(Citation: Linux FTP)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0699",
+    "name": "Mythic",
+    "aliases": [
+      "Mythic"
+    ],
+    "description": "[Mythic](https://attack.mitre.org/software/S0699) is an open source, cross-platform post-exploitation/command and control platform. [Mythic](https://attack.mitre.org/software/S0699) is designed to \"plug-n-play\" with various agents and communication channels.(Citation: Mythic Github)(Citation: Mythic SpecterOps)(Citation: Mythc Documentation) Deployed [Mythic](https://attack.mitre.org/software/S0699) C2 servers have been observed as part of potentially malicious infrastructure.(Citation: RecordedFuture 2021 Ad Infra)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0040",
+    "name": "HTRAN",
+    "aliases": [
+      "HTRAN",
+      "HUC Packet Transmit Tool"
+    ],
+    "description": "[HTRAN](https://attack.mitre.org/software/S0040) is a tool that proxies connections through intermediate hops and aids users in disguising their true geographical location. It can be used by adversaries to hide their location when interacting with the victim networks. (Citation: Operation Quantum Entanglement)(Citation: NCSC Joint Report Public Tools)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0195",
+    "name": "SDelete",
+    "aliases": [
+      "SDelete"
+    ],
+    "description": "[SDelete](https://attack.mitre.org/software/S0195) is an application that securely deletes data in a way that makes it unrecoverable. It is part of the Microsoft Sysinternals suite of tools. (Citation: Microsoft SDelete July 2016)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0262",
+    "name": "QuasarRAT",
+    "aliases": [
+      "QuasarRAT",
+      "xRAT"
+    ],
+    "description": "[QuasarRAT](https://attack.mitre.org/software/S0262) is an open-source, remote access tool that has been publicly available on GitHub since at least 2014. [QuasarRAT](https://attack.mitre.org/software/S0262) is developed in the C# language.(Citation: GitHub QuasarRAT)(Citation: Volexity Patchwork June 2018)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S1205",
+    "name": "cipher.exe",
+    "aliases": [
+      "cipher.exe"
+    ],
+    "description": "[cipher.exe](https://attack.mitre.org/software/S1205) is a native Microsoft utility that manages encryption of directories and files on NTFS (New Technology File System) partitions by using the Encrypting File System (EFS).(Citation: cipher.exe)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S1071",
+    "name": "Rubeus",
+    "aliases": [
+      "Rubeus"
+    ],
+    "description": "[Rubeus](https://attack.mitre.org/software/S1071) is a C# toolset designed for raw Kerberos interaction that has been used since at least 2020, including in ransomware operations.(Citation: GitHub Rubeus March 2023)(Citation: FireEye KEGTAP SINGLEMALT October 2020)(Citation: DFIR Ryuk's Return October 2020)(Citation: DFIR Ryuk 2 Hour Speed Run November 2020)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0183",
+    "name": "Tor",
+    "aliases": [
+      "Tor"
+    ],
+    "description": "[Tor](https://attack.mitre.org/software/S0183) is a software suite and network that provides increased anonymity on the Internet. It creates a multi-hop proxy network and utilizes multilayer encryption to protect both the message and routing information. [Tor](https://attack.mitre.org/software/S0183) utilizes \"Onion Routing,\" in which messages are encrypted with multiple layers of encryption; at each step in the proxy network, the topmost layer is decrypted and the contents forwarded on to the next node until it reaches its destination. (Citation: Dingledine Tor The Second-Generation Onion Router)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0552",
+    "name": "AdFind",
+    "aliases": [
+      "AdFind"
+    ],
+    "description": "[AdFind](https://attack.mitre.org/software/S0552) is a free command-line query tool that can be used for gathering information from Active Directory.(Citation: Red Canary Hospital Thwarted Ryuk October 2020)(Citation: FireEye FIN6 Apr 2019)(Citation: FireEye Ryuk and Trickbot January 2019)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0645",
+    "name": "Wevtutil",
+    "aliases": [
+      "Wevtutil"
+    ],
+    "description": "[Wevtutil](https://attack.mitre.org/software/S0645) is a Windows command-line utility that enables administrators to retrieve information about event logs and publishers.(Citation: Wevtutil Microsoft Documentation)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0224",
+    "name": "Havij",
+    "aliases": [],
+    "description": "[Havij](https://attack.mitre.org/software/S0224) is an automatic SQL Injection tool distributed by the Iranian ITSecTeam security company. Havij has been used by penetration testers and adversaries. (Citation: Check Point Havij Analysis)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S1209",
+    "name": "Quick Assist",
+    "aliases": [
+      "Quick Assist"
+    ],
+    "description": "[Quick Assist](https://attack.mitre.org/software/S1209) is a remote assistance tool primarily for Microsoft Windows, although a macOS version also exists. [Quick Assist](https://attack.mitre.org/software/S1209) allows for remote screen sharing and, with end user approval, remote control and command execution on the enabling device.(Citation: Microsoft Storm-1811 2024)(Citation: Microsoft Quick Assist 2024)",
+    "source": "MITRE_STIX"
+  },
+  {
+    "mitre_id": "S0029",
+    "name": "PsExec",
+    "aliases": [
+      "PsExec"
+    ],
+    "description": "[PsExec](https://attack.mitre.org/software/S0029) is a free Microsoft tool that can be used to execute a program on another computer. It is used by IT administrators and attackers.(Citation: Russinovich Sysinternals)(Citation: SANS PsExec)",
+    "source": "MITRE_STIX"
+  }
+]

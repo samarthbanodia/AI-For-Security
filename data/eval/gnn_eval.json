@@ -1,0 +1,391 @@
+{
+  "timestamp": "2026-03-24T04:33:48.369231",
+  "mine2": {
+    "retriever": "GNN",
+    "per_query": [
+      {
+        "query_id": "F01",
+        "tier": "FACTUAL",
+        "P@5": 0.4,
+        "R@5": 0.2857,
+        "NDCG@5": 0.6934,
+        "P@10": 0.4,
+        "R@10": 0.5714,
+        "NDCG@10": 0.7037,
+        "P@20": 0.25,
+        "R@20": 0.7143,
+        "NDCG@20": 0.703,
+        "AP": 0.5167,
+        "MRR": 0.5,
+        "num_results": 20
+      },
+      {
+        "query_id": "F02",
+        "tier": "FACTUAL",
+        "P@5": 0.2,
+        "R@5": 1.0,
+        "NDCG@5": 1.0,
+        "P@10": 0.1,
+        "R@10": 1.0,
+        "NDCG@10": 1.0,
+        "P@20": 0.05,
+        "R@20": 1.0,
+        "NDCG@20": 1.0,
+        "AP": 1.0,
+        "MRR": 1.0,
+        "num_results": 20
+      },
+      {
+        "query_id": "F03",
+        "tier": "FACTUAL",
+        "P@5": 0.0,
+        "R@5": 0.0,
+        "NDCG@5": 0.0,
+        "P@10": 0.0,
+        "R@10": 0.0,
+        "NDCG@10": 0.0,
+        "P@20": 0.1,
+        "R@20": 1.0,
+        "NDCG@20": 0.3033,
+        "AP": 0.0958,
+        "MRR": 0.0667,
+        "num_results": 20
+      },
+      {
+        "query_id": "F04",
+        "tier": "FACTUAL",
+        "P@5": 0.0,
+        "R@5": 0.0,
+        "NDCG@5": 0.0,
+        "P@10": 0.0,
+        "R@10": 0.0,
+        "NDCG@10": 0.0,
+        "P@20": 0.05,
+        "R@20": 1.0,
+        "NDCG@20": 0.2314,
+        "AP": 0.0526,
+        "MRR": 0.0526,
+        "num_results": 20
+      },
+      {
+        "query_id": "F05",
+        "tier": "FACTUAL",
+        "P@5": 0.2,
+        "R@5": 1.0,
+        "NDCG@5": 1.0,
+        "P@10": 0.2,
+        "R@10": 1.0,
+        "NDCG@10": 0.7904,
+        "P@20": 0.15,
+        "R@20": 1.0,
+        "NDCG@20": 0.725,
+        "AP": 0.4714,
+        "MRR": 1.0,
+        "num_results": 20
+      },
+      {
+        "query_id": "R01",
+        "tier": "REASONING",
+        "P@5": 0.0,
+        "R@5": 0.0,
+        "NDCG@5": 0.0,
+        "P@10": 0.0,
+        "R@10": 0.0,
+        "NDCG@10": 0.0,
+        "P@20": 0.05,
+        "R@20": 0.1429,
+        "NDCG@20": 0.2626,
+        "AP": 0.0769,
+        "MRR": 0.0769,
+        "num_results": 20
+      },
+      {
+        "query_id": "R02",
+        "tier": "REASONING",
+        "P@5": 0.4,
+        "R@5": 0.3333,
+        "NDCG@5": 1.0,
+        "P@10": 0.3,
+        "R@10": 0.5,
+        "NDCG@10": 0.9134,
+        "P@20": 0.3,
+        "R@20": 1.0,
+        "NDCG@20": 0.8099,
+        "AP": 0.5479,
+        "MRR": 1.0,
+        "num_results": 20
+      },
+      {
+        "query_id": "R03",
+        "tier": "REASONING",
+        "P@5": 0.0,
+        "R@5": 0.0,
+        "NDCG@5": 0.0,
+        "P@10": 0.0,
+        "R@10": 0.0,
+        "NDCG@10": 0.0,
+        "P@20": 0.0,
+        "R@20": 0.0,
+        "NDCG@20": 0.0,
+        "AP": 0.0,
+        "MRR": 0.0,
+        "num_results": 20
+      },
+      {
+        "query_id": "R04",
+        "tier": "REASONING",
+        "P@5": 0.0,
+        "R@5": 0.0,
+        "NDCG@5": 0.0,
+        "P@10": 0.2,
+        "R@10": 0.3333,
+        "NDCG@10": 0.389,
+        "P@20": 0.1,
+        "R@20": 0.3333,
+        "NDCG@20": 0.389,
+        "AP": 0.1825,
+        "MRR": 0.1429,
+        "num_results": 20
+      },
+      {
+        "query_id": "R05",
+        "tier": "REASONING",
+        "P@5": 0.4,
+        "R@5": 0.5,
+        "NDCG@5": 1.0,
+        "P@10": 0.2,
+        "R@10": 0.5,
+        "NDCG@10": 1.0,
+        "P@20": 0.1,
+        "R@20": 0.5,
+        "NDCG@20": 1.0,
+        "AP": 1.0,
+        "MRR": 1.0,
+        "num_results": 20
+      },
+      {
+        "query_id": "A01",
+        "tier": "ANALYTICAL",
+        "P@5": 0.6,
+        "R@5": 0.375,
+        "NDCG@5": 0.9469,
+        "P@10": 0.6,
+        "R@10": 0.75,
+        "NDCG@10": 0.89,
+        "P@20": 0.4,
+        "R@20": 1.0,
+        "NDCG@20": 0.868,
+        "AP": 0.6582,
+        "MRR": 1.0,
+        "num_results": 20
+      },
+      {
+        "query_id": "A02",
+        "tier": "ANALYTICAL",
+        "P@5": 0.2,
+        "R@5": 0.2,
+        "NDCG@5": 0.6309,
+        "P@10": 0.1,
+        "R@10": 0.2,
+        "NDCG@10": 0.6309,
+        "P@20": 0.2,
+        "R@20": 0.8,
+        "NDCG@20": 0.5543,
+        "AP": 0.2918,
+        "MRR": 0.5,
+        "num_results": 20
+      },
+      {
+        "query_id": "A03",
+        "tier": "ANALYTICAL",
+        "P@5": 0.0,
+        "R@5": 0.0,
+        "NDCG@5": 0.0,
+        "P@10": 0.0,
+        "R@10": 0.0,
+        "NDCG@10": 0.0,
+        "P@20": 0.0,
+        "R@20": 0.0,
+        "NDCG@20": 0.0,
+        "AP": 0.0,
+        "MRR": 0.0,
+        "num_results": 20
+      },
+      {
+        "query_id": "A04",
+        "tier": "ANALYTICAL",
+        "P@5": 0.0,
+        "R@5": 0.0,
+        "NDCG@5": 0.0,
+        "P@10": 0.0,
+        "R@10": 0.0,
+        "NDCG@10": 0.0,
+        "P@20": 0.0,
+        "R@20": 0.0,
+        "NDCG@20": 0.0,
+        "AP": 0.0,
+        "MRR": 0.0,
+        "num_results": 20
+      },
+      {
+        "query_id": "A05",
+        "tier": "ANALYTICAL",
+        "P@5": 0.4,
+        "R@5": 0.4,
+        "NDCG@5": 0.5438,
+        "P@10": 0.5,
+        "R@10": 1.0,
+        "NDCG@10": 0.6189,
+        "P@20": 0.4,
+        "R@20": 1.0,
+        "NDCG@20": 0.656,
+        "AP": 0.4556,
+        "MRR": 0.3333,
+        "num_results": 20
+      }
+    ],
+    "aggregate": {
+      "P@5": 0.1867,
+      "R@5": 0.2729,
+      "NDCG@5": 0.4543,
+      "P@10": 0.1733,
+      "R@10": 0.3903,
+      "NDCG@10": 0.4624,
+      "P@20": 0.1433,
+      "R@20": 0.6327,
+      "NDCG@20": 0.5002,
+      "AP": 0.3566,
+      "MRR": 0.4448,
+      "num_results": 20.0,
+      "MAP": 0.3566
+    },
+    "tier_breakdown": {
+      "FACTUAL": {
+        "P@5": 0.16,
+        "R@5": 0.4571,
+        "NDCG@5": 0.5387,
+        "P@10": 0.14,
+        "R@10": 0.5143,
+        "NDCG@10": 0.4988,
+        "P@20": 0.12,
+        "R@20": 0.9429,
+        "NDCG@20": 0.5925,
+        "AP": 0.4273,
+        "MRR": 0.5239,
+        "num_results": 20.0,
+        "MAP": 0.4273
+      },
+      "REASONING": {
+        "P@5": 0.16,
+        "R@5": 0.1667,
+        "NDCG@5": 0.4,
+        "P@10": 0.14,
+        "R@10": 0.2667,
+        "NDCG@10": 0.4605,
+        "P@20": 0.11,
+        "R@20": 0.3952,
+        "NDCG@20": 0.4923,
+        "AP": 0.3615,
+        "MRR": 0.444,
+        "num_results": 20.0,
+        "MAP": 0.3615
+      },
+      "ANALYTICAL": {
+        "P@5": 0.24,
+        "R@5": 0.195,
+        "NDCG@5": 0.4243,
+        "P@10": 0.24,
+        "R@10": 0.39,
+        "NDCG@10": 0.428,
+        "P@20": 0.2,
+        "R@20": 0.56,
+        "NDCG@20": 0.4157,
+        "AP": 0.2811,
+        "MRR": 0.3667,
+        "num_results": 20.0,
+        "MAP": 0.2811
+      }
+    }
+  },
+  "judge": {
+    "per_query": [
+      {
+        "query_id": "F01",
+        "tier": "FACTUAL",
+        "error": "LLMJudge.judge_single() got an unexpected keyword argument 'context'"
+      },
+      {
+        "query_id": "F02",
+        "tier": "FACTUAL",
+        "error": "LLMJudge.judge_single() got an unexpected keyword argument 'context'"
+      },
+      {
+        "query_id": "F03",
+        "tier": "FACTUAL",
+        "error": "LLMJudge.judge_single() got an unexpected keyword argument 'context'"
+      },
+      {
+        "query_id": "F04",
+        "tier": "FACTUAL",
+        "error": "LLMJudge.judge_single() got an unexpected keyword argument 'context'"
+      },
+      {
+        "query_id": "F05",
+        "tier": "FACTUAL",
+        "error": "LLMJudge.judge_single() got an unexpected keyword argument 'context'"
+      },
+      {
+        "query_id": "R01",
+        "tier": "REASONING",
+        "error": "LLMJudge.judge_single() got an unexpected keyword argument 'context'"
+      },
+      {
+        "query_id": "R02",
+        "tier": "REASONING",
+        "error": "LLMJudge.judge_single() got an unexpected keyword argument 'context'"
+      },
+      {
+        "query_id": "R03",
+        "tier": "REASONING",
+        "error": "LLMJudge.judge_single() got an unexpected keyword argument 'context'"
+      },
+      {
+        "query_id": "R04",
+        "tier": "REASONING",
+        "error": "LLMJudge.judge_single() got an unexpected keyword argument 'context'"
+      },
+      {
+        "query_id": "R05",
+        "tier": "REASONING",
+        "error": "LLMJudge.judge_single() got an unexpected keyword argument 'context'"
+      },
+      {
+        "query_id": "A01",
+        "tier": "ANALYTICAL",
+        "error": "LLMJudge.judge_single() got an unexpected keyword argument 'context'"
+      },
+      {
+        "query_id": "A02",
+        "tier": "ANALYTICAL",
+        "error": "LLMJudge.judge_single() got an unexpected keyword argument 'context'"
+      },
+      {
+        "query_id": "A03",
+        "tier": "ANALYTICAL",
+        "error": "LLMJudge.judge_single() got an unexpected keyword argument 'context'"
+      },
+      {
+        "query_id": "A04",
+        "tier": "ANALYTICAL",
+        "error": "LLMJudge.judge_single() got an unexpected keyword argument 'context'"
+      },
+      {
+        "query_id": "A05",
+        "tier": "ANALYTICAL",
+        "error": "LLMJudge.judge_single() got an unexpected keyword argument 'context'"
+      }
+    ],
+    "aggregate": {},
+    "tier_breakdown": {}
+  }
+}

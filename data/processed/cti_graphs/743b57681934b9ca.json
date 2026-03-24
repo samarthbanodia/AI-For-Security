@@ -1,0 +1,2005 @@
+{
+  "doc_id": "743b57681934b9ca",
+  "doc_title": "743B57681934B9Ca",
+  "source_file": "data/reports/pahalgam_report.txt",
+  "threat_actors": [
+    {
+      "name": "Transparent Tribe",
+      "aliases": [
+        "APT36"
+      ],
+      "nation_state": "Pakistan",
+      "motivation": "espionage",
+      "sophistication": "advanced",
+      "confidence": 0.9,
+      "evidence": "\"Seqrite Labs APT team has discovered 'Pahalgam Terror Attack' themed documents being used by the Pakistan-linked APT group Transparent Tribe (APT36) to target Indian Government and Defense personnel.\"",
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0000"
+      ]
+    },
+    {
+      "name": "APT36",
+      "aliases": [
+        "Transparent Tribe"
+      ],
+      "nation_state": "unknown",
+      "motivation": "espionage",
+      "sophistication": "advanced",
+      "confidence": 0.9,
+      "evidence": "Hence these campaigns are attributed to APT36 with high confidence, to have involved delivering Crimson RAT, hidden behind fake documents or malicious links embedded in spoofed domains.",
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0004"
+      ]
+    }
+  ],
+  "intrusion_sets": [],
+  "attack_campaigns": [
+    {
+      "name": "Pahalgam Attack Themed Campaign",
+      "aliases": [],
+      "description": "A campaign using 'Pahalgam Terror Attack' themed documents to target Indian Government and Defense personnel through credential phishing and malicious payloads.",
+      "start_date": "2025-04-22",
+      "end_date": null,
+      "objective": "Espionage targeting Indian Government and Defense personnel.",
+      "confidence": 0.9,
+      "evidence": "\"Seqrite Labs APT team has discovered 'Pahalgam Terror Attack' themed documents being used by the Pakistan-linked APT group Transparent Tribe (APT36) to target Indian Government and Defense personnel.\"",
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0000"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "name": "Crimson RAT",
+      "aliases": [],
+      "description": "A remote access trojan used by Transparent Tribe for espionage purposes.",
+      "tool_type": "rat",
+      "mitre_software_id": "S0120",
+      "confidence": 0.9,
+      "evidence": "\"macro-laced document used to deploy the group's well-known Crimson RAT.\"",
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0000",
+        "743b57681934b9ca_chunk_0003",
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "name": "PowerPoint PPAM Dropper",
+      "aliases": [],
+      "description": "A PowerPoint add-on file containing malicious macros that extracts embedded files into a hidden directory, determines the payload based on the Windows version, and opens a decoy file with an embedded phishing URL while executing the Crimson RAT payload.",
+      "tool_type": "dropper",
+      "mitre_software_id": "unknown",
+      "confidence": 0.9,
+      "evidence": "A PowerPoint add-on file with the same name as the phishing document 'Report & Update Regarding Pahalgam Terror Attack.ppam' has been identified which contains malicious macros.",
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0002"
+      ]
+    }
+  ],
+  "malware": [
+    {
+      "name": "Crimson RAT",
+      "aliases": [],
+      "description": "A remote access trojan (RAT) dropped as 'WEISTT.jpg' with internal name 'jnmxrvt hcsm.exe'. It uses a PDB path convention and is associated with phishing campaigns.",
+      "malware_type": "rat",
+      "platforms": [
+        "Windows"
+      ],
+      "mitre_software_id": "unknown",
+      "confidence": 0.9,
+      "evidence": "The final Crimson RAT dropped has internal name 'jnmxrvt hcsm.exe' and dropped as 'WEISTT.jpg' with similar PDB convention.",
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0002",
+        "743b57681934b9ca_chunk_0004",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0007",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010"
+      ]
+    }
+  ],
+  "vulnerabilities": [],
+  "threat_objects": [
+    {
+      "name": "Indian Government",
+      "object_type": "organization",
+      "sector": "government",
+      "country": "India",
+      "domain": null,
+      "ip": null,
+      "criticality": "high",
+      "confidence": 0.9,
+      "evidence": "\"Seqrite Labs APT team has discovered 'Pahalgam Terror Attack' themed documents being used by the Pakistan-linked APT group Transparent Tribe (APT36) to target Indian Government and Defense personnel.\"",
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0000"
+      ]
+    },
+    {
+      "name": "Indian Defense Personnel",
+      "object_type": "user",
+      "sector": "defense",
+      "country": "India",
+      "domain": null,
+      "ip": null,
+      "criticality": "high",
+      "confidence": 0.9,
+      "evidence": "\"Seqrite Labs APT team has discovered 'Pahalgam Terror Attack' themed documents being used by the Pakistan-linked APT group Transparent Tribe (APT36) to target Indian Government and Defense personnel.\"",
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0000"
+      ]
+    },
+    {
+      "name": "Jammu & Kashmir Police",
+      "object_type": "organization",
+      "sector": "government",
+      "country": "India",
+      "domain": "jkpolice.gov.in",
+      "ip": null,
+      "criticality": "high",
+      "confidence": 0.9,
+      "evidence": "The domain mimics the legitimate Jammu & Kasmir Police (jkpolice[.]gov[.]in), an official Indian police website.",
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0001",
+        "743b57681934b9ca_chunk_0002"
+      ]
+    },
+    {
+      "name": "Ministry of Defence",
+      "object_type": "organization",
+      "sector": "government",
+      "country": "India",
+      "domain": null,
+      "ip": null,
+      "criticality": "high",
+      "confidence": 0.9,
+      "evidence": "OCR TEXT FROM EMBEDDED DECOY LETTER / LOGIN IMAGE: Govt of India, Ministry of Defence",
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0001"
+      ]
+    },
+    {
+      "name": "Indian military personnel",
+      "object_type": "user",
+      "sector": "military",
+      "country": "India",
+      "domain": null,
+      "ip": null,
+      "criticality": "high",
+      "confidence": 0.9,
+      "evidence": "APT36 (Transparent Tribe) that has a long history of targeting: Indian military personnel",
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0004"
+      ]
+    },
+    {
+      "name": "Government agencies",
+      "object_type": "organization",
+      "sector": "government",
+      "country": "India",
+      "domain": null,
+      "ip": null,
+      "criticality": "high",
+      "confidence": 0.9,
+      "evidence": "APT36 (Transparent Tribe) that has a long history of targeting: Government agencies",
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0004"
+      ]
+    },
+    {
+      "name": "Defense and research organizations",
+      "object_type": "organization",
+      "sector": "defense",
+      "country": "India",
+      "domain": null,
+      "ip": null,
+      "criticality": "high",
+      "confidence": 0.9,
+      "evidence": "APT36 (Transparent Tribe) that has a long history of targeting: Defense and research organizations",
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0004"
+      ]
+    },
+    {
+      "name": "Activists and journalists focused on Kashmir",
+      "object_type": "user",
+      "sector": "media",
+      "country": "India",
+      "domain": null,
+      "ip": null,
+      "criticality": "medium",
+      "confidence": 0.9,
+      "evidence": "APT36 (Transparent Tribe) that has a long history of targeting: Activists and journalists focused on Kashmir",
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0004"
+      ]
+    }
+  ],
+  "indicators": [
+    {
+      "type": "filename",
+      "value": "Action Points & Response by Govt Regarding Pahalgam Terror Attack.pdf",
+      "context": "Phishing document used in the campaign.",
+      "associated_malware": [],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0000"
+      ]
+    },
+    {
+      "type": "filename",
+      "value": "Report Update Regarding Pahalgam Terror Attack.pdf",
+      "context": "Phishing document used in the campaign.",
+      "associated_malware": [],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0000"
+      ]
+    },
+    {
+      "type": "filename",
+      "value": "Report & Update Regarding Pahalgam Terror Attack.pdf",
+      "context": "Phishing document used in the campaign.",
+      "associated_malware": [],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0000"
+      ]
+    },
+    {
+      "type": "filename",
+      "value": "J&K Police Letter Dated 17 April 2025.pdf",
+      "context": "Phishing document used in the campaign.",
+      "associated_malware": [],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0000"
+      ]
+    },
+    {
+      "type": "filename",
+      "value": "ROD on Review Meeting held on 10 April 2025 by Secy DRDO.pdf",
+      "context": "Phishing document used in the campaign.",
+      "associated_malware": [],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0000"
+      ]
+    },
+    {
+      "type": "filename",
+      "value": "RECORD OF DISCUSSION TECHNICAL REVIEW MEETING NOTICE, 07 April 2025 (1).pdf",
+      "context": "Phishing document used in the campaign.",
+      "associated_malware": [],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0000"
+      ]
+    },
+    {
+      "type": "filename",
+      "value": "MEETING NOTICE - 13th JWG meeting between India and Nepal.pdf",
+      "context": "Phishing document used in the campaign.",
+      "associated_malware": [],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0000"
+      ]
+    },
+    {
+      "type": "filename",
+      "value": "Agenda Points for Joint Venture Meeting at IHQ MoD on 04 March 2025.pdf",
+      "context": "Phishing document used in the campaign.",
+      "associated_malware": [],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0000"
+      ]
+    },
+    {
+      "type": "filename",
+      "value": "DO Letter Integrated HQ of MoD dated 3 March.pdf",
+      "context": "Phishing document used in the campaign.",
+      "associated_malware": [],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0000"
+      ]
+    },
+    {
+      "type": "filename",
+      "value": "Collegiate Meeting Notice & Action Points MoD 24 March.pdf",
+      "context": "Phishing document used in the campaign.",
+      "associated_malware": [],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0000"
+      ]
+    },
+    {
+      "type": "filename",
+      "value": "Letter to the Raksha Mantri Office Dated 26 Feb 2025.pdf",
+      "context": "Phishing document used in the campaign.",
+      "associated_malware": [],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0000"
+      ]
+    },
+    {
+      "type": "filename",
+      "value": "Alleged Case of Sexual Harassment by Senior Army Officer.pdf",
+      "context": "Phishing document used in the campaign.",
+      "associated_malware": [],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0000"
+      ]
+    },
+    {
+      "type": "filename",
+      "value": "Agenda Points of Meeting of Dept of Defence held at 11March 25.html",
+      "context": "Phishing document used in the campaign.",
+      "associated_malware": [],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0000"
+      ]
+    },
+    {
+      "type": "filename",
+      "value": "Action Points of Meeting of Dept of Defence held at 10March 25.html",
+      "context": "Phishing document used in the campaign.",
+      "associated_malware": [],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0000"
+      ]
+    },
+    {
+      "type": "filename",
+      "value": "Agenda Points of Meeting of External Affairs Dept 10 March 25.pdf.html",
+      "context": "Phishing document used in the campaign.",
+      "associated_malware": [],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0000"
+      ]
+    },
+    {
+      "type": "url",
+      "value": "hxxps://jkpolice[.]gov[.]in[.]kashmirattack[.]exposed/service/",
+      "context": "Phishing URL embedded in the document leading to a fake login page.",
+      "associated_malware": [
+        "Crimson RAT"
+      ],
+      "associated_technique": "T1566",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0001",
+        "743b57681934b9ca_chunk_0002"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "jkpolice[.]gov[.]in[.]kashmirattack[.]exposed",
+      "context": "Fake domain mimicking Jammu & Kashmir Police for phishing.",
+      "associated_malware": [
+        "Crimson RAT"
+      ],
+      "associated_technique": "T1566",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0001",
+        "743b57681934b9ca_chunk_0002"
+      ]
+    },
+    {
+      "type": "filename",
+      "value": "Report & Update Regarding Pahalgam Terror Attack.ppam",
+      "context": "Malicious PowerPoint add-on file used as a dropper.",
+      "associated_malware": [
+        "Crimson RAT"
+      ],
+      "associated_technique": "T1204",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0002"
+      ]
+    },
+    {
+      "type": "filename",
+      "value": "WEISTT.jpg",
+      "context": "Dropped file containing Crimson RAT payload.",
+      "associated_malware": [
+        "Crimson RAT"
+      ],
+      "associated_technique": "T1204",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0002"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "93.127.133.58",
+      "context": "C2 server",
+      "associated_malware": [
+        "Crimson RAT"
+      ],
+      "associated_technique": "T1071",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0003",
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "jkpolice.gov.in.kashmirattack.exposed",
+      "context": "Phishing domain",
+      "associated_malware": [],
+      "associated_technique": "T1566",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0003",
+        "743b57681934b9ca_chunk_0004"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "iaf.nic.in.ministryofdefenceindia.org",
+      "context": "Phishing domain",
+      "associated_malware": [],
+      "associated_technique": "T1566",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0003",
+        "743b57681934b9ca_chunk_0004"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "email.gov.in.ministryofdefenceindia.org",
+      "context": "Phishing domain",
+      "associated_malware": [],
+      "associated_technique": "T1566",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0003",
+        "743b57681934b9ca_chunk_0004"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "email.gov.in.departmentofdefenceindia.link",
+      "context": "Phishing domain",
+      "associated_malware": [],
+      "associated_technique": "T1566",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0003",
+        "743b57681934b9ca_chunk_0004"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "email.gov.in.departmentofdefence.de",
+      "context": "Phishing domain",
+      "associated_malware": [],
+      "associated_technique": "T1566",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0003",
+        "743b57681934b9ca_chunk_0004"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "email.gov.in.briefcases.email",
+      "context": "Phishing domain",
+      "associated_malware": [],
+      "associated_technique": "T1566",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0003",
+        "743b57681934b9ca_chunk_0004"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "email.gov.in.modindia.link",
+      "context": "Phishing domain",
+      "associated_malware": [],
+      "associated_technique": "T1566",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0003",
+        "743b57681934b9ca_chunk_0004"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "email.gov.in.defenceindia.ltd",
+      "context": "Phishing domain",
+      "associated_malware": [],
+      "associated_technique": "T1566",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0003",
+        "743b57681934b9ca_chunk_0004"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "email.gov.in.indiadefencedepartment.link",
+      "context": "Phishing domain",
+      "associated_malware": [],
+      "associated_technique": "T1566",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0003",
+        "743b57681934b9ca_chunk_0004"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "email.gov.in.departmentofspace.info",
+      "context": "Phishing domain",
+      "associated_malware": [],
+      "associated_technique": "T1566",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0003",
+        "743b57681934b9ca_chunk_0004"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "email.gov.in.indiangov.download",
+      "context": "Phishing domain",
+      "associated_malware": [],
+      "associated_technique": "T1566",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0003",
+        "743b57681934b9ca_chunk_0004"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "indianarmy.nic.in.departmentofdefence.de",
+      "context": "Phishing domain",
+      "associated_malware": [],
+      "associated_technique": "T1566",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0003",
+        "743b57681934b9ca_chunk_0004"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "indianarmy.nic.in.ministryofdefenceindia.org",
+      "context": "Phishing domain",
+      "associated_malware": [],
+      "associated_technique": "T1566",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0003",
+        "743b57681934b9ca_chunk_0004"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "email.gov.in.indiandefence.work",
+      "context": "Phishing domain",
+      "associated_malware": [],
+      "associated_technique": "T1566",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0003",
+        "743b57681934b9ca_chunk_0004"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "email.gov.in.drdosurvey.info",
+      "context": "Phishing domain",
+      "associated_malware": [],
+      "associated_technique": "T1566",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0003",
+        "743b57681934b9ca_chunk_0004"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "c4fb60217e3d43eac92074c45228506a",
+      "context": "Phishing Documents",
+      "associated_malware": [],
+      "associated_technique": "unknown",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0007",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "172fff2634545cf59d59c179d139e0aa",
+      "context": "Phishing Documents",
+      "associated_malware": [],
+      "associated_technique": "unknown",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0007",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "7b08580a4f6995f645a5bf8addbefa68",
+      "context": "Phishing Documents",
+      "associated_malware": [],
+      "associated_technique": "unknown",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0007",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "1b71434e049fb8765d528ecabd722072",
+      "context": "Phishing Documents",
+      "associated_malware": [],
+      "associated_technique": "unknown",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0007",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "c4f591cad9d158e2fbb0ed6425ce3804",
+      "context": "Phishing Documents",
+      "associated_malware": [],
+      "associated_technique": "unknown",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0007",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "5f03629508f46e822cf08d7864f585d3",
+      "context": "Phishing Documents",
+      "associated_malware": [],
+      "associated_technique": "unknown",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0007",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "f5cd5f616a482645bbf8f4c51ee38958",
+      "context": "Phishing Documents",
+      "associated_malware": [],
+      "associated_technique": "unknown",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0007",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "fa2c39adbb0ca7aeab5bc5cd1ffb2f08",
+      "context": "Phishing Documents",
+      "associated_malware": [],
+      "associated_technique": "unknown",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0007",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "00cd306f7cdcfe187c561dd42ab40f33",
+      "context": "Phishing Documents",
+      "associated_malware": [],
+      "associated_technique": "unknown",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0007",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "ca27970308b2fdeaa3a8e8e53c86cd3e",
+      "context": "Phishing Documents",
+      "associated_malware": [],
+      "associated_technique": "unknown",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0007",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "d946e3e94fec670f9e47aca186ecaabe",
+      "context": "PPAM/XLAM",
+      "associated_malware": [],
+      "associated_technique": "unknown",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0007",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "e18c4172329c32d8394ba0658d5212c2",
+      "context": "PPAM/XLAM",
+      "associated_malware": [],
+      "associated_technique": "unknown",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0007",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "2fde001f4c17c8613480091fa48b55a0",
+      "context": "PPAM/XLAM",
+      "associated_malware": [],
+      "associated_technique": "unknown",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0007",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "c1f4c9f969f955dec2465317b526b600",
+      "context": "PPAM/XLAM",
+      "associated_malware": [],
+      "associated_technique": "unknown",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0007",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "026e8e7acb2f2a156f8afff64fd54066",
+      "context": "Crimson RAT",
+      "associated_malware": [
+        "Crimson RAT"
+      ],
+      "associated_technique": "unknown",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0007",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "fb64c22d37c502bde55b19688d40c803",
+      "context": "Crimson RAT",
+      "associated_malware": [
+        "Crimson RAT"
+      ],
+      "associated_technique": "unknown",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0007",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "70b8040730c62e4a52a904251fa74029",
+      "context": "Crimson RAT",
+      "associated_malware": [
+        "Crimson RAT"
+      ],
+      "associated_technique": "unknown",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0007",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "3efec6ffcbfe79f71f5410eb46f1c19e",
+      "context": "Crimson RAT",
+      "associated_malware": [
+        "Crimson RAT"
+      ],
+      "associated_technique": "unknown",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0007",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "b03211f6feccd3a62273368b52f6079d",
+      "context": "Crimson RAT",
+      "associated_malware": [
+        "Crimson RAT"
+      ],
+      "associated_technique": "unknown",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0007",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "104.129.27.14",
+      "context": "C2 IP",
+      "associated_malware": [
+        "Crimson RAT"
+      ],
+      "associated_technique": "unknown",
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0005",
+        "743b57681934b9ca_chunk_0006",
+        "743b57681934b9ca_chunk_0008",
+        "743b57681934b9ca_chunk_0009",
+        "743b57681934b9ca_chunk_0010",
+        "743b57681934b9ca_chunk_0011",
+        "743b57681934b9ca_chunk_0012",
+        "743b57681934b9ca_chunk_0013"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "93.127.133.58",
+      "context": "Crimson RAT C2 server",
+      "associated_malware": [
+        "Crimson RAT"
+      ],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0007"
+      ]
+    },
+    {
+      "type": "hash",
+      "value": "104.129.27.14",
+      "context": "Crimson RAT C2 server",
+      "associated_malware": [
+        "Crimson RAT"
+      ],
+      "associated_technique": null,
+      "confidence": 0.9,
+      "source_chunks": [
+        "743b57681934b9ca_chunk_0007"
+      ]
+    }
+  ],
+  "attack_steps": [
+    {
+      "sequence": 1,
+      "technique_id": "T1566",
+      "technique_name": "Phishing",
+      "tactic": "Initial Access",
+      "tool_or_malware": null,
+      "target": "Government officials using @gov.in or @nic.in email accounts",
+      "description": "The attacker sends phishing documents containing a malicious URL leading to a fake login page to steal government credentials.",
+      "confidence": 0.9
+    },
+    {
+      "sequence": 2,
+      "technique_id": "T1204",
+      "technique_name": "User Execution",
+      "tactic": "Execution",
+      "tool_or_malware": "PowerPoint PPAM Dropper",
+      "target": "Windows systems",
+      "description": "The malicious PowerPoint add-on file executes macros to extract embedded files, determine the payload based on the Windows version, and execute the Crimson RAT payload.",
+      "confidence": 0.9
+    },
+    {
+      "sequence": 3,
+      "technique_id": "T1204",
+      "technique_name": "User Execution",
+      "tactic": "Execution",
+      "tool_or_malware": "Crimson RAT",
+      "target": "Windows systems",
+      "description": "The Crimson RAT payload is executed after being dropped as 'WEISTT.jpg'.",
+      "confidence": 0.9
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2025-04-21",
+      "event": "Compilation timestamp of Crimson RAT payloads.",
+      "confidence": 0.9
+    },
+    {
+      "date": "2025-04-22",
+      "event": "Pahalgam Terror Attack occurred.",
+      "confidence": 0.9
+    },
+    {
+      "date": "2025-04-24",
+      "event": "Phishing PDF created with author listed as 'Kalu Badshah'.",
+      "confidence": 0.9
+    }
+  ],
+  "impact": [
+    {
+      "metric": "geopolitical",
+      "value": "chaos or political message spread",
+      "unit": "qualitative",
+      "timestamp": null
+    },
+    {
+      "metric": "Disruption of Sensitive Operations",
+      "value": "Compromise of personal or organizational security",
+      "unit": "description",
+      "timestamp": null
+    },
+    {
+      "metric": "Information Operations",
+      "value": "Exposure of sensitive documents or dissemination of false information",
+      "unit": "description",
+      "timestamp": null
+    },
+    {
+      "metric": "Espionage and Data Breaches",
+      "value": "Theft of sensitive data or deployment of malware",
+      "unit": "description",
+      "timestamp": null
+    },
+    {
+      "metric": "Disruption of Sensitive Operations",
+      "value": "unknown",
+      "unit": "unknown",
+      "timestamp": null
+    },
+    {
+      "metric": "Information Operations",
+      "value": "unknown",
+      "unit": "unknown",
+      "timestamp": null
+    },
+    {
+      "metric": "Espionage and Data Breaches",
+      "value": "unknown",
+      "unit": "unknown",
+      "timestamp": null
+    }
+  ],
+  "relationships": [
+    {
+      "source_type": "TA",
+      "source_name": "Transparent Tribe",
+      "relationship": "CONDUCTED",
+      "target_type": "AC",
+      "target_name": "Pahalgam Attack Themed Campaign",
+      "confidence": 0.9,
+      "evidence_text": "Seqrite Labs APT team has discovered 'Pahalgam Terror Attack' themed documents being used by the Pakistan-linked APT group Transparent Tribe (APT36) to target Indian Government and Defense personnel.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "Transparent Tribe",
+      "relationship": "DEPLOYED",
+      "target_type": "TO",
+      "target_name": "Crimson RAT",
+      "confidence": 0.9,
+      "evidence_text": "Macro-laced document used to deploy the group's well-known Crimson RAT.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "AC",
+      "source_name": "Pahalgam Attack Themed Campaign",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "Indian Government",
+      "confidence": 0.9,
+      "evidence_text": "Seqrite Labs APT team has discovered 'Pahalgam Terror Attack' themed documents being used by the Pakistan-linked APT group Transparent Tribe (APT36) to target Indian Government and Defense personnel.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "AC",
+      "source_name": "Pahalgam Attack Themed Campaign",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "Indian Defense Personnel",
+      "confidence": 0.9,
+      "evidence_text": "Seqrite Labs APT team has discovered 'Pahalgam Terror Attack' themed documents being used by the Pakistan-linked APT group Transparent Tribe (APT36) to target Indian Government and Defense personnel.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "Action Points & Response by Govt Regarding Pahalgam Terror Attack.pdf",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "AC",
+      "target_name": "Pahalgam Attack Themed Campaign",
+      "confidence": 0.9,
+      "evidence_text": "Phishing document used in the campaign.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "Report Update Regarding Pahalgam Terror Attack.pdf",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "AC",
+      "target_name": "Pahalgam Attack Themed Campaign",
+      "confidence": 0.9,
+      "evidence_text": "Phishing document used in the campaign.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "Report & Update Regarding Pahalgam Terror Attack.pdf",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "AC",
+      "target_name": "Pahalgam Attack Themed Campaign",
+      "confidence": 0.9,
+      "evidence_text": "Phishing document used in the campaign.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "J&K Police Letter Dated 17 April 2025.pdf",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "AC",
+      "target_name": "Pahalgam Attack Themed Campaign",
+      "confidence": 0.9,
+      "evidence_text": "Phishing document used in the campaign.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "ROD on Review Meeting held on 10 April 2025 by Secy DRDO.pdf",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "AC",
+      "target_name": "Pahalgam Attack Themed Campaign",
+      "confidence": 0.9,
+      "evidence_text": "Phishing document used in the campaign.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "RECORD OF DISCUSSION TECHNICAL REVIEW MEETING NOTICE, 07 April 2025 (1).pdf",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "AC",
+      "target_name": "Pahalgam Attack Themed Campaign",
+      "confidence": 0.9,
+      "evidence_text": "Phishing document used in the campaign.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "MEETING NOTICE - 13th JWG meeting between India and Nepal.pdf",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "AC",
+      "target_name": "Pahalgam Attack Themed Campaign",
+      "confidence": 0.9,
+      "evidence_text": "Phishing document used in the campaign.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "Agenda Points for Joint Venture Meeting at IHQ MoD on 04 March 2025.pdf",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "AC",
+      "target_name": "Pahalgam Attack Themed Campaign",
+      "confidence": 0.9,
+      "evidence_text": "Phishing document used in the campaign.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "DO Letter Integrated HQ of MoD dated 3 March.pdf",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "AC",
+      "target_name": "Pahalgam Attack Themed Campaign",
+      "confidence": 0.9,
+      "evidence_text": "Phishing document used in the campaign.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "Collegiate Meeting Notice & Action Points MoD 24 March.pdf",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "AC",
+      "target_name": "Pahalgam Attack Themed Campaign",
+      "confidence": 0.9,
+      "evidence_text": "Phishing document used in the campaign.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "Letter to the Raksha Mantri Office Dated 26 Feb 2025.pdf",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "AC",
+      "target_name": "Pahalgam Attack Themed Campaign",
+      "confidence": 0.9,
+      "evidence_text": "Phishing document used in the campaign.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "Alleged Case of Sexual Harassment by Senior Army Officer.pdf",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "AC",
+      "target_name": "Pahalgam Attack Themed Campaign",
+      "confidence": 0.9,
+      "evidence_text": "Phishing document used in the campaign.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "Agenda Points of Meeting of Dept of Defence held at 11March 25.html",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "AC",
+      "target_name": "Pahalgam Attack Themed Campaign",
+      "confidence": 0.9,
+      "evidence_text": "Phishing document used in the campaign.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "Action Points of Meeting of Dept of Defence held at 10March 25.html",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "AC",
+      "target_name": "Pahalgam Attack Themed Campaign",
+      "confidence": 0.9,
+      "evidence_text": "Phishing document used in the campaign.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "Agenda Points of Meeting of External Affairs Dept 10 March 25.pdf.html",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "AC",
+      "target_name": "Pahalgam Attack Themed Campaign",
+      "confidence": 0.9,
+      "evidence_text": "Phishing document used in the campaign.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "hxxps://jkpolice[.]gov[.]in[.]kashmirattack[.]exposed/service/",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TOB",
+      "target_name": "Phishing URL embedded in the document leading to a fake login page.",
+      "confidence": 0.9,
+      "evidence_text": "Phishing URL embedded in the document leading to a fake login page.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "jkpolice[.]gov[.]in[.]kashmirattack[.]exposed",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TOB",
+      "target_name": "Fake domain mimicking Jammu & Kashmir Police for phishing.",
+      "confidence": 0.9,
+      "evidence_text": "Fake domain mimicking Jammu & Kashmir Police for phishing.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TO",
+      "source_name": "Phishing",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "Government officials using @gov.in or @nic.in email accounts",
+      "confidence": 0.9,
+      "evidence_text": "The attacker sends phishing documents containing a malicious URL leading to a fake login page to steal government credentials.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TO",
+      "source_name": "PowerPoint PPAM Dropper",
+      "relationship": "DEPLOYED",
+      "target_type": "MW",
+      "target_name": "Crimson RAT",
+      "confidence": 0.9,
+      "evidence_text": "The malicious PowerPoint add-on file executes macros to extract embedded files, determine the payload based on the Windows version, and execute the Crimson RAT payload.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "MW",
+      "source_name": "Crimson RAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "Government credentials (@gov.in, @nic.in)",
+      "confidence": 0.9,
+      "evidence_text": "The phishing URL mimics a legitimate government website to steal credentials entered by users.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "hxxps://jkpolice[.]gov[.]in[.]kashmirattack[.]exposed/service/",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "MW",
+      "target_name": "Crimson RAT",
+      "confidence": 0.9,
+      "evidence_text": "Phishing URL mimicking a legitimate government website.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "jkpolice[.]gov[.]in[.]kashmirattack[.]exposed",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "MW",
+      "target_name": "Crimson RAT",
+      "confidence": 0.9,
+      "evidence_text": "Fake domain mimicking a legitimate government website.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "Report & Update Regarding Pahalgam Terror Attack.ppam",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "MW",
+      "target_name": "Crimson RAT",
+      "confidence": 0.9,
+      "evidence_text": "Malicious PowerPoint add-on file used as a dropper.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "WEISTT.jpg",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "MW",
+      "target_name": "Crimson RAT",
+      "confidence": 0.9,
+      "evidence_text": "Dropped file containing Crimson RAT payload.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TO",
+      "source_name": "Crimson RAT",
+      "relationship": "USES",
+      "target_type": "TOB",
+      "target_name": "93.127.133.58",
+      "confidence": 0.9,
+      "evidence_text": "The actual C2 after decoding is: 93.127.133[.]58",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TO",
+      "source_name": "Crimson RAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "jkpolice.gov.in.kashmirattack.exposed",
+      "confidence": 0.9,
+      "evidence_text": "The phishing domains identified through hunting have the creation day just one or two days after the documents were created. PHISHING DOMAINS: jkpolice[.]gov[.]in[.]kashmirattack[.]exposed",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TO",
+      "source_name": "Crimson RAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "iaf.nic.in.ministryofdefenceindia.org",
+      "confidence": 0.9,
+      "evidence_text": "The phishing domains identified through hunting have the creation day just one or two days after the documents were created. PHISHING DOMAINS: iaf[.]nic[.]in[.]ministryofdefenceindia[.]org",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TO",
+      "source_name": "Crimson RAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "email.gov.in.ministryofdefenceindia.org",
+      "confidence": 0.9,
+      "evidence_text": "The phishing domains identified through hunting have the creation day just one or two days after the documents were created. PHISHING DOMAINS: email[.]gov[.]in[.]ministryofdefenceindia[.]org",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TO",
+      "source_name": "Crimson RAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "email.gov.in.departmentofdefenceindia.link",
+      "confidence": 0.9,
+      "evidence_text": "The phishing domains identified through hunting have the creation day just one or two days after the documents were created. PHISHING DOMAINS: email[.]gov[.]in[.]departmentofdefenceindia[.]link",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TO",
+      "source_name": "Crimson RAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "email.gov.in.departmentofdefence.de",
+      "confidence": 0.9,
+      "evidence_text": "The phishing domains identified through hunting have the creation day just one or two days after the documents were created. PHISHING DOMAINS: email[.]gov[.]in[.]departmentofdefence[.]de",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TO",
+      "source_name": "Crimson RAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "email.gov.in.briefcases.email",
+      "confidence": 0.9,
+      "evidence_text": "The phishing domains identified through hunting have the creation day just one or two days after the documents were created. PHISHING DOMAINS: email[.]gov[.]in[.]briefcases[.]email",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TO",
+      "source_name": "Crimson RAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "email.gov.in.modindia.link",
+      "confidence": 0.9,
+      "evidence_text": "The phishing domains identified through hunting have the creation day just one or two days after the documents were created. PHISHING DOMAINS: email[.]gov[.]in[.]modindia[.]link",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TO",
+      "source_name": "Crimson RAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "email.gov.in.defenceindia.ltd",
+      "confidence": 0.9,
+      "evidence_text": "The phishing domains identified through hunting have the creation day just one or two days after the documents were created. PHISHING DOMAINS: email[.]gov[.]in[.]defenceindia[.]ltd",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TO",
+      "source_name": "Crimson RAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "email.gov.in.indiadefencedepartment.link",
+      "confidence": 0.9,
+      "evidence_text": "The phishing domains identified through hunting have the creation day just one or two days after the documents were created. PHISHING DOMAINS: email[.]gov[.]in[.]indiadefencedepartment[.]link",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TO",
+      "source_name": "Crimson RAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "email.gov.in.departmentofspace.info",
+      "confidence": 0.9,
+      "evidence_text": "The phishing domains identified through hunting have the creation day just one or two days after the documents were created. PHISHING DOMAINS: email[.]gov[.]in[.]departmentofspace[.]info",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TO",
+      "source_name": "Crimson RAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "email.gov.in.indiangov.download",
+      "confidence": 0.9,
+      "evidence_text": "The phishing domains identified through hunting have the creation day just one or two days after the documents were created. PHISHING DOMAINS: email[.]gov[.]in[.]indiangov[.]download",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TO",
+      "source_name": "Crimson RAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "indianarmy.nic.in.departmentofdefence.de",
+      "confidence": 0.9,
+      "evidence_text": "The phishing domains identified through hunting have the creation day just one or two days after the documents were created. PHISHING DOMAINS: indianarmy[.]nic[.]in[.]departmentofdefence[.]de",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TO",
+      "source_name": "Crimson RAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "indianarmy.nic.in.ministryofdefenceindia.org",
+      "confidence": 0.9,
+      "evidence_text": "The phishing domains identified through hunting have the creation day just one or two days after the documents were created. PHISHING DOMAINS: indianarmy[.]nic[.]in[.]ministryofdefenceindia[.]org",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TO",
+      "source_name": "Crimson RAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "email.gov.in.indiandefence.work",
+      "confidence": 0.9,
+      "evidence_text": "The phishing domains identified through hunting have the creation day just one or two days after the documents were created. PHISHING DOMAINS: email[.]gov[.]in[.]indiandefence[.]work",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TO",
+      "source_name": "Crimson RAT",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "email.gov.in.drdosurvey.info",
+      "confidence": 0.9,
+      "evidence_text": "The phishing domains identified through hunting have the creation day just one or two days after the documents were created. PHISHING DOMAINS: email[.]gov[.]in[.]drdosurvey[.]info",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "93.127.133.58",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TO",
+      "target_name": "Crimson RAT",
+      "confidence": 0.9,
+      "evidence_text": "The actual C2 after decoding is: 93.127.133[.]58",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "APT36",
+      "relationship": "DEPLOYED",
+      "target_type": "MW",
+      "target_name": "Crimson RAT",
+      "confidence": 0.9,
+      "evidence_text": "Hence these campaigns are attributed to APT36 with high confidence, to have involved delivering Crimson RAT, hidden behind fake documents or malicious links embedded in spoofed domains.",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "APT36",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "Indian military personnel",
+      "confidence": 0.9,
+      "evidence_text": "APT36 (Transparent Tribe) that has a long history of targeting: Indian military personnel",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "APT36",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "Government agencies",
+      "confidence": 0.9,
+      "evidence_text": "APT36 (Transparent Tribe) that has a long history of targeting: Government agencies",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "APT36",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "Defense and research organizations",
+      "confidence": 0.9,
+      "evidence_text": "APT36 (Transparent Tribe) that has a long history of targeting: Defense and research organizations",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "TA",
+      "source_name": "APT36",
+      "relationship": "TARGETS",
+      "target_type": "TOB",
+      "target_name": "Activists and journalists focused on Kashmir",
+      "confidence": 0.9,
+      "evidence_text": "APT36 (Transparent Tribe) that has a long history of targeting: Activists and journalists focused on Kashmir",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "jkpolice.gov.in.kashmirattack.exposed",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TA",
+      "target_name": "APT36",
+      "confidence": 0.9,
+      "evidence_text": "The suspicious domains are part of a phishing and disinformation infrastructure consistent with tactics previously used by APT36 (Transparent Tribe).",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "iaf.nic.in.ministryofdefenceindia.org",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TA",
+      "target_name": "APT36",
+      "confidence": 0.9,
+      "evidence_text": "The suspicious domains are part of a phishing and disinformation infrastructure consistent with tactics previously used by APT36 (Transparent Tribe).",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "email.gov.in.ministryofdefenceindia.org",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TA",
+      "target_name": "APT36",
+      "confidence": 0.9,
+      "evidence_text": "The suspicious domains are part of a phishing and disinformation infrastructure consistent with tactics previously used by APT36 (Transparent Tribe).",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "email.gov.in.departmentofdefenceindia.link",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TA",
+      "target_name": "APT36",
+      "confidence": 0.9,
+      "evidence_text": "The suspicious domains are part of a phishing and disinformation infrastructure consistent with tactics previously used by APT36 (Transparent Tribe).",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "email.gov.in.departmentofdefence.de",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TA",
+      "target_name": "APT36",
+      "confidence": 0.9,
+      "evidence_text": "The suspicious domains are part of a phishing and disinformation infrastructure consistent with tactics previously used by APT36 (Transparent Tribe).",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "email.gov.in.briefcases.email",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TA",
+      "target_name": "APT36",
+      "confidence": 0.9,
+      "evidence_text": "The suspicious domains are part of a phishing and disinformation infrastructure consistent with tactics previously used by APT36 (Transparent Tribe).",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "email.gov.in.modindia.link",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TA",
+      "target_name": "APT36",
+      "confidence": 0.9,
+      "evidence_text": "The suspicious domains are part of a phishing and disinformation infrastructure consistent with tactics previously used by APT36 (Transparent Tribe).",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "email.gov.in.defenceindia.ltd",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TA",
+      "target_name": "APT36",
+      "confidence": 0.9,
+      "evidence_text": "The suspicious domains are part of a phishing and disinformation infrastructure consistent with tactics previously used by APT36 (Transparent Tribe).",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "email.gov.in.indiadefencedepartment.link",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TA",
+      "target_name": "APT36",
+      "confidence": 0.9,
+      "evidence_text": "The suspicious domains are part of a phishing and disinformation infrastructure consistent with tactics previously used by APT36 (Transparent Tribe).",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "email.gov.in.departmentofspace.info",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TA",
+      "target_name": "APT36",
+      "confidence": 0.9,
+      "evidence_text": "The suspicious domains are part of a phishing and disinformation infrastructure consistent with tactics previously used by APT36 (Transparent Tribe).",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "email.gov.in.indiangov.download",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TA",
+      "target_name": "APT36",
+      "confidence": 0.9,
+      "evidence_text": "The suspicious domains are part of a phishing and disinformation infrastructure consistent with tactics previously used by APT36 (Transparent Tribe).",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "indianarmy.nic.in.departmentofdefence.de",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TA",
+      "target_name": "APT36",
+      "confidence": 0.9,
+      "evidence_text": "The suspicious domains are part of a phishing and disinformation infrastructure consistent with tactics previously used by APT36 (Transparent Tribe).",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "indianarmy.nic.in.ministryofdefenceindia.org",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TA",
+      "target_name": "APT36",
+      "confidence": 0.9,
+      "evidence_text": "The suspicious domains are part of a phishing and disinformation infrastructure consistent with tactics previously used by APT36 (Transparent Tribe).",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "email.gov.in.indiandefence.work",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TA",
+      "target_name": "APT36",
+      "confidence": 0.9,
+      "evidence_text": "The suspicious domains are part of a phishing and disinformation infrastructure consistent with tactics previously used by APT36 (Transparent Tribe).",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "email.gov.in.drdosurvey.info",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TA",
+      "target_name": "APT36",
+      "confidence": 0.9,
+      "evidence_text": "The suspicious domains are part of a phishing and disinformation infrastructure consistent with tactics previously used by APT36 (Transparent Tribe).",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "c4fb60217e3d43eac92074c45228506a",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TO",
+      "target_name": "Phishing Documents",
+      "confidence": 0.9,
+      "evidence_text": "Phishing Documents (hashes) c4fb60217e3d43eac92074c45228506a",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "172fff2634545cf59d59c179d139e0aa",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TO",
+      "target_name": "Phishing Documents",
+      "confidence": 0.9,
+      "evidence_text": "Phishing Documents (hashes) 172fff2634545cf59d59c179d139e0aa",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "7b08580a4f6995f645a5bf8addbefa68",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TO",
+      "target_name": "Phishing Documents",
+      "confidence": 0.9,
+      "evidence_text": "Phishing Documents (hashes) 7b08580a4f6995f645a5bf8addbefa68",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "1b71434e049fb8765d528ecabd722072",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TO",
+      "target_name": "Phishing Documents",
+      "confidence": 0.9,
+      "evidence_text": "Phishing Documents (hashes) 1b71434e049fb8765d528ecabd722072",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "c4f591cad9d158e2fbb0ed6425ce3804",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TO",
+      "target_name": "Phishing Documents",
+      "confidence": 0.9,
+      "evidence_text": "Phishing Documents (hashes) c4f591cad9d158e2fbb0ed6425ce3804",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "5f03629508f46e822cf08d7864f585d3",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TO",
+      "target_name": "Phishing Documents",
+      "confidence": 0.9,
+      "evidence_text": "Phishing Documents (hashes) 5f03629508f46e822cf08d7864f585d3",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "f5cd5f616a482645bbf8f4c51ee38958",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TO",
+      "target_name": "Phishing Documents",
+      "confidence": 0.9,
+      "evidence_text": "Phishing Documents (hashes) f5cd5f616a482645bbf8f4c51ee38958",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "fa2c39adbb0ca7aeab5bc5cd1ffb2f08",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TO",
+      "target_name": "Phishing Documents",
+      "confidence": 0.9,
+      "evidence_text": "Phishing Documents (hashes) fa2c39adbb0ca7aeab5bc5cd1ffb2f08",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "00cd306f7cdcfe187c561dd42ab40f33",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TO",
+      "target_name": "Phishing Documents",
+      "confidence": 0.9,
+      "evidence_text": "Phishing Documents (hashes) 00cd306f7cdcfe187c561dd42ab40f33",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "ca27970308b2fdeaa3a8e8e53c86cd3e",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TO",
+      "target_name": "Phishing Documents",
+      "confidence": 0.9,
+      "evidence_text": "Phishing Documents (hashes) ca27970308b2fdeaa3a8e8e53c86cd3e",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "d946e3e94fec670f9e47aca186ecaabe",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TO",
+      "target_name": "PPAM/XLAM",
+      "confidence": 0.9,
+      "evidence_text": "PPAM/XLAM d946e3e94fec670f9e47aca186ecaabe",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "e18c4172329c32d8394ba0658d5212c2",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TO",
+      "target_name": "PPAM/XLAM",
+      "confidence": 0.9,
+      "evidence_text": "PPAM/XLAM e18c4172329c32d8394ba0658d5212c2",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "2fde001f4c17c8613480091fa48b55a0",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TO",
+      "target_name": "PPAM/XLAM",
+      "confidence": 0.9,
+      "evidence_text": "PPAM/XLAM 2fde001f4c17c8613480091fa48b55a0",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "c1f4c9f969f955dec2465317b526b600",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "TO",
+      "target_name": "PPAM/XLAM",
+      "confidence": 0.9,
+      "evidence_text": "PPAM/XLAM c1f4c9f969f955dec2465317b526b600",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "026e8e7acb2f2a156f8afff64fd54066",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "MW",
+      "target_name": "Crimson RAT",
+      "confidence": 0.9,
+      "evidence_text": "Crimson RAT 026e8e7acb2f2a156f8afff64fd54066",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "fb64c22d37c502bde55b19688d40c803",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "MW",
+      "target_name": "Crimson RAT",
+      "confidence": 0.9,
+      "evidence_text": "Crimson RAT fb64c22d37c502bde55b19688d40c803",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "70b8040730c62e4a52a904251fa74029",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "MW",
+      "target_name": "Crimson RAT",
+      "confidence": 0.9,
+      "evidence_text": "Crimson RAT 70b8040730c62e4a52a904251fa74029",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "3efec6ffcbfe79f71f5410eb46f1c19e",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "MW",
+      "target_name": "Crimson RAT",
+      "confidence": 0.9,
+      "evidence_text": "Crimson RAT 3efec6ffcbfe79f71f5410eb46f1c19e",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "b03211f6feccd3a62273368b52f6079d",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "MW",
+      "target_name": "Crimson RAT",
+      "confidence": 0.9,
+      "evidence_text": "Crimson RAT b03211f6feccd3a62273368b52f6079d",
+      "source_doc": "743b57681934b9ca"
+    },
+    {
+      "source_type": "Indicator",
+      "source_name": "104.129.27.14",
+      "relationship": "ASSOCIATED_WITH",
+      "target_type": "MW",
+      "target_name": "Crimson RAT",
+      "confidence": 0.9,
+      "evidence_text": "IP '104.129.27.14' is associated with Crimson RAT as a C2 server.",
+      "source_doc": "743b57681934b9ca"
+    }
+  ]
+}
